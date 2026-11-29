@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-11-28T07:51:17Z",
-  "reportDate": "2026-11-28",
+  "generatedAt": "2026-11-29T07:29:08Z",
+  "reportDate": "2026-11-29",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
@@ -10,56 +10,56 @@
       "category": "生态与鸟类",
       "source": "Nature Ecology",
       "title": "全球森林结构地图数据集发布",
-      "summary": "《自然-生态与进化》在线发表一套统一的全球激光雷达数据集，可用于量化全球木本生态系统结构，为相关研究提供新机遇。",
+      "summary": "全球统一激光雷达数据集可量化木本生态系统结构，为相关研究提供新工具。",
       "url": "https://www.nature.com/articles/s41559-026-03228-6"
     },
     {
-      "id": "8ac033fb31a1e35f23674c66f1d891d9a7ef1d93c02cf23721e85ba0a51eae1f",
+      "id": "0bd289b6012feb84c64dac1d07fca1dd07a43fe04f48acca8141c1bbe089ee46",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "独角鲸“独角”暗藏工程奇迹",
-      "summary": "科学家用先进X射线技术发现，独角鲸标志性的螺旋长牙内部存在两条方向相反的微观螺旋结构，展现出非凡的自然工程特性。",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm"
+      "title": "地球板块构造引擎或始于25亿年前",
+      "summary": "科学家发现古老岩石中的化学特征显示，约25亿年前地球地质历史发生根本性转变，最早地壳的痕迹从地质记录中突然消失，表明地表演化方式发生了剧变。",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
     },
     {
-      "id": "65e067513a05324abc8865e4a8d89565db1e4f2d8d7ecc8a9127e181bf06d7d5",
+      "id": "b3db4424cbd388a4a0908aa64d4e8f086ec7d7943209a4ffdaecfbaffbaf4cb4",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "西班牙首相与对手最后拉票",
-      "summary": "西班牙首相桑切斯试图在民调落后情况下逆转选情，其主要对手指责他隐瞒真相并称其“背叛”。",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+      "title": "以色列领导对手将举行关键会谈以打破选举僵局",
+      "summary": "看守总理内塔尼亚胡将会见有一周时间组建政府的甘茨，双方将举行关键谈判以打破选举僵局。",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "608475b166cb82a6a350c31ba44fccd3cd2971c3267d5a2b5231f927ca8343ce",
       "category": "人文社会",
       "source": "Aeon Essays",
       "title": "思维的能量",
-      "summary": "心智运作模型众多却忽视本质，两位作者在Aeon撰文探讨思维能量这一被忽略的核心要素。",
+      "summary": "本文探讨心智运作的多种模型，指出它们均忽视了一个关键要素。",
       "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
     },
     {
-      "id": "be85ae796ec0347d5264ac318734b4415bc2d62883154759add980912230dabe",
+      "id": "f3595d7b1edf9403b4f0bd5385d0a1f86e94a76c69dfa73bac3b6db240a058b7",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "古德曼谈《罗斯安》、科恩兄弟与新片",
-      "summary": "演员古德曼与舒尔曼对话，回顾其塑造的经典夸张角色，并坦承抑郁曾致多年酗酒。",
-      "url": "https://www.newyorker.com/podcast/the-new-yorker-radio-hour/john-goodman-on-roseanne-the-coen-brothers-and-digger"
+      "title": "意大利牙医的“灾难”诊疗",
+      "summary": "作者担忧根管治疗，更担心那位看似失控的意大利女牙医的“修复”意味着什么。",
+      "url": "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster"
     },
     {
       "id": "333aea681f20594a2b85f4f1bee3105724527c90ad734d25b90196b25c5b0b4e",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
       "title": "2027年35岁以下创新者提名开启",
-      "summary": "MIT科技评论启动2027年“35岁以下创新者”评选，征集全球杰出年轻科学家、企业家和发明家提名；同时报道一项仿生窗口技术，可实时观测大脑活动，为神经科学研究提供新工具。",
+      "summary": "MIT科技评论启动2027年“35岁以下创新者”评选，征集全球年轻科学家、企业家和发明家提名；同时报道了一项仿生窗口技术，可实时观测大脑活动，为神经科学研究提供新工具。",
       "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
     },
     {
-      "id": "979e22972f743c1451fecf671f23348cdaf00d2fc2265c59a52b630be4da88ee",
+      "id": "e9aeb9b51e2c5bb71aa146ac629c8f6afe2a0185d1c2bc6779289526efc3b42e",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "英伟达暂停向东南亚发货芯片",
-      "summary": "英伟达已通知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚运送服务器，原因是美国加大力度阻止AI芯片流入中国。",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+      "title": "伊朗据称在对美军事行动中使用星链",
+      "summary": "报道称伊朗在针对美国的军事行动中使用了星链，SpaceX首席执行官马斯克得知后似乎对此不满。",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
     }
   ]
 }
