@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-11-29T07:29:08Z",
-  "reportDate": "2026-11-29",
+  "generatedAt": "2026-11-30T08:25:25Z",
+  "reportDate": "2026-11-30",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
       "id": "5f89b5c5da08fef946afb0bb51da5ec4ca1fd71ace5cec2f8f1394932361ab5a",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "全球森林结构地图数据集发布",
-      "summary": "全球统一激光雷达数据集可量化木本生态系统结构，为相关研究提供新工具。",
+      "title": "全球森林结构地图数据集",
+      "summary": "该研究发布了一套协调统一的全球激光雷达数据集，可用于量化全球木本生态系统结构，为相关研究提供重要数据基础。",
       "url": "https://www.nature.com/articles/s41559-026-03228-6"
     },
     {
@@ -18,48 +18,48 @@
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
       "title": "地球板块构造引擎或始于25亿年前",
-      "summary": "科学家发现古老岩石中的化学特征显示，约25亿年前地球地质历史发生根本性转变，最早地壳的痕迹从地质记录中突然消失，表明地表演化方式发生了剧变。",
+      "summary": "科学家发现，约25亿年前地球地质记录中最早地壳的化学痕迹突然消失，表明地表演化方式发生重大转变，暗示板块构造引擎可能在那时启动。",
       "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
     },
     {
-      "id": "b3db4424cbd388a4a0908aa64d4e8f086ec7d7943209a4ffdaecfbaffbaf4cb4",
+      "id": "b34a3319dd875a0cf0e1061536144345cbcbb24e2f3686f53cfc56426838c7cb",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "以色列领导对手将举行关键会谈以打破选举僵局",
-      "summary": "看守总理内塔尼亚胡将会见有一周时间组建政府的甘茨，双方将举行关键谈判以打破选举僵局。",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+      "title": "西班牙极右翼51年来首次有望掌权",
+      "summary": "西班牙人民党与极右翼Vox党若达成联合执政协议，有望获得议会多数席位。",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "608475b166cb82a6a350c31ba44fccd3cd2971c3267d5a2b5231f927ca8343ce",
       "category": "人文社会",
       "source": "Aeon Essays",
       "title": "思维的能量",
-      "summary": "本文探讨心智运作的多种模型，指出它们均忽视了一个关键要素。",
+      "summary": "科学家提出众多心智模型，但都忽略了某种关键要素。",
       "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
     },
     {
-      "id": "f3595d7b1edf9403b4f0bd5385d0a1f86e94a76c69dfa73bac3b6db240a058b7",
+      "id": "707c20537670c735b178530d6e6f76906aa7cb7fd16a4f0c7cf0b676fbef0286",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "意大利牙医的“灾难”诊疗",
-      "summary": "作者担忧根管治疗，更担心那位看似失控的意大利女牙医的“修复”意味着什么。",
-      "url": "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster"
+      "title": "《安多》编剧谈新作《巨兽》",
+      "summary": "托尼·吉尔罗伊携新片《巨兽》回归大银幕，这位《安多》《迈克尔·克莱顿》的创作者畅谈编剧艺术的精妙之处及本片的创作历程。",
+      "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
     },
     {
       "id": "333aea681f20594a2b85f4f1bee3105724527c90ad734d25b90196b25c5b0b4e",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
       "title": "2027年35岁以下创新者提名开启",
-      "summary": "MIT科技评论启动2027年“35岁以下创新者”评选，征集全球年轻科学家、企业家和发明家提名；同时报道了一项仿生窗口技术，可实时观测大脑活动，为神经科学研究提供新工具。",
+      "summary": "MIT科技评论启动2027年35岁以下创新者评选，表彰全球杰出年轻科学家、企业家和发明家，同时报道仿生窗口窥探大脑技术进展。",
       "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
     },
     {
-      "id": "e9aeb9b51e2c5bb71aa146ac629c8f6afe2a0185d1c2bc6779289526efc3b42e",
+      "id": "d562d4f2254fd843429f18ecd54b4b092f1a4ae3e199b0b50f295c70b6c0d802",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "伊朗据称在对美军事行动中使用星链",
-      "summary": "报道称伊朗在针对美国的军事行动中使用了星链，SpaceX首席执行官马斯克得知后似乎对此不满。",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+      "title": "印度Astrobase融资7500万美元研发可复用火箭",
+      "summary": "印度班加罗尔初创公司Astrobase融资7500万美元，研发SpaceX风格可复用火箭，计划2029年首次入轨发射，其发动机采用与SpaceX猛禽发动机相同的燃烧循环技术。",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
     }
   ]
 }
