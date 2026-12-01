@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-11-30T08:25:25Z",
-  "reportDate": "2026-11-30",
+  "generatedAt": "2026-12-01T16:07:41Z",
+  "reportDate": "2026-12-02",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "5f89b5c5da08fef946afb0bb51da5ec4ca1fd71ace5cec2f8f1394932361ab5a",
+      "id": "3cec78e01665e7b2da23a2733dbe6176069d473bb6055e30048683fa6d239f34",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "全球森林结构地图数据集",
-      "summary": "该研究发布了一套协调统一的全球激光雷达数据集，可用于量化全球木本生态系统结构，为相关研究提供重要数据基础。",
-      "url": "https://www.nature.com/articles/s41559-026-03228-6"
+      "title": "土地来源骨料开采的未来生物多样性风险",
+      "summary": "全球建筑骨料需求与生物多样性保护存在冲突，研究对不同社会经济情景下骨料开采对陆生脊椎动物的风险进行了空间显式定量评估。",
+      "url": "https://www.nature.com/articles/s41559-026-03245-5"
     },
     {
-      "id": "0bd289b6012feb84c64dac1d07fca1dd07a43fe04f48acca8141c1bbe089ee46",
+      "id": "54d47b81ccbeab6c77fa623373f80fb6fc46e4cc1629c1c8e326099ab557d935",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "地球板块构造引擎或始于25亿年前",
-      "summary": "科学家发现，约25亿年前地球地质记录中最早地壳的化学痕迹突然消失，表明地表演化方式发生重大转变，暗示板块构造引擎可能在那时启动。",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+      "title": "远古头骨挑战人类进化传统认知",
+      "summary": "对远古头骨的分析表明，人类大脑变大、面部变小的进化过程远比科学家此前认为的复杂，随机进化变化、生物约束和文化突破可能发挥了更大作用。",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
     },
     {
-      "id": "b34a3319dd875a0cf0e1061536144345cbcbb24e2f3686f53cfc56426838c7cb",
+      "id": "ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "西班牙极右翼51年来首次有望掌权",
-      "summary": "西班牙人民党与极右翼Vox党若达成联合执政协议，有望获得议会多数席位。",
-      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+      "title": "黄仁勋否认向疑似中国间谍提供敏感信息",
+      "summary": "英伟达CEO黄仁勋今日将在国会山接受两个国会委员会成员的质询，他否认曾向疑似中国间谍泄露敏感信息。",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "608475b166cb82a6a350c31ba44fccd3cd2971c3267d5a2b5231f927ca8343ce",
+      "id": "2f0b0c13230e059f49fc8b267c48b7656df06f41c8120fa37931c4f211b434e6",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "思维的能量",
-      "summary": "科学家提出众多心智模型，但都忽略了某种关键要素。",
-      "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+      "title": "编程时代变迁",
+      "summary": "AI已能编写大量软件，开发者对此态度分化。但编程只是软件开发的一个阶段。",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
     },
     {
-      "id": "707c20537670c735b178530d6e6f76906aa7cb7fd16a4f0c7cf0b676fbef0286",
+      "id": "8ce45925c1cf169f14933980e26f0100961e85bed2d5988de0a53f9a9f8feeba",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "《安多》编剧谈新作《巨兽》",
-      "summary": "托尼·吉尔罗伊携新片《巨兽》回归大银幕，这位《安多》《迈克尔·克莱顿》的创作者畅谈编剧艺术的精妙之处及本片的创作历程。",
-      "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
+      "title": "每日漫画：12月1日星期二",
+      "summary": "该漫画以最新新闻和时事为素材进行创作。",
+      "url": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-1st-apology-notes"
     },
     {
-      "id": "333aea681f20594a2b85f4f1bee3105724527c90ad734d25b90196b25c5b0b4e",
+      "id": "2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "2027年35岁以下创新者提名开启",
-      "summary": "MIT科技评论启动2027年35岁以下创新者评选，表彰全球杰出年轻科学家、企业家和发明家，同时报道仿生窗口窥探大脑技术进展。",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+      "title": "构建下一代认知网络",
+      "summary": "传统二进制计算难以应对智能体AI等模糊概率性任务，需构建新型认知网络。",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
     },
     {
-      "id": "d562d4f2254fd843429f18ecd54b4b092f1a4ae3e199b0b50f295c70b6c0d802",
+      "id": "fbdc02e0bded591a05a98ec7b0905bc8a3c6fd09ce3d545165919f775a63e540",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "印度Astrobase融资7500万美元研发可复用火箭",
-      "summary": "印度班加罗尔初创公司Astrobase融资7500万美元，研发SpaceX风格可复用火箭，计划2029年首次入轨发射，其发动机采用与SpaceX猛禽发动机相同的燃烧循环技术。",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+      "title": "谷歌扩展出版商工具",
+      "summary": "谷歌扩展“收藏”功能和出版商资料，并推出AI搜索流量的详细分析工具，以帮助出版商应对搜索流量下降。",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
     }
   ]
 }
