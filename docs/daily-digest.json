@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-01T16:07:41Z",
-  "reportDate": "2026-12-02",
+  "generatedAt": "2026-12-02T21:34:59Z",
+  "reportDate": "2026-12-03",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "3cec78e01665e7b2da23a2733dbe6176069d473bb6055e30048683fa6d239f34",
+      "id": "b4f72a7bd5a7a5c9fba87782b64d2f1003164f43f2d2d85d1a706fc76cfd1376",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "土地来源骨料开采的未来生物多样性风险",
-      "summary": "全球建筑骨料需求与生物多样性保护存在冲突，研究对不同社会经济情景下骨料开采对陆生脊椎动物的风险进行了空间显式定量评估。",
-      "url": "https://www.nature.com/articles/s41559-026-03245-5"
+      "title": "气候塑造北温带植物群落性状-物候关系",
+      "summary": "研究发现北半球植物群落空间物候格局与功能性状的关联随气候而变化，仅凭气候和粗略植被分类难以解释大尺度物候模式。",
+      "url": "https://www.nature.com/articles/s41559-026-03252-6"
     },
     {
-      "id": "54d47b81ccbeab6c77fa623373f80fb6fc46e4cc1629c1c8e326099ab557d935",
+      "id": "a3bdda827fa2cc4038425a5de3f381d9068fddc5c9abbfc1a5c79a214fdad21b",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "远古头骨挑战人类进化传统认知",
-      "summary": "对远古头骨的分析表明，人类大脑变大、面部变小的进化过程远比科学家此前认为的复杂，随机进化变化、生物约束和文化突破可能发挥了更大作用。",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+      "title": "月球土壤种出土豆",
+      "summary": "科学家在模拟月壤中添加30%蚯蚓堆肥后成功种植土豆，其生长效果与地球土壤相当，且营养价值未下降，天然毒素无明显增加。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
     },
     {
-      "id": "ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e",
+      "id": "3b355d446a3a1bc5ca42f7664e297270ab335dd7e3d51c745761777c1991285f",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "黄仁勋否认向疑似中国间谍提供敏感信息",
-      "summary": "英伟达CEO黄仁勋今日将在国会山接受两个国会委员会成员的质询，他否认曾向疑似中国间谍泄露敏感信息。",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+      "title": "鲁比奥警告乌克兰战争或蔓延至他国",
+      "summary": "美国国务卿在布鲁塞尔北约峰会上发言，盟友日益担忧敌对行动可能蔓延至北约领土。",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "2f0b0c13230e059f49fc8b267c48b7656df06f41c8120fa37931c4f211b434e6",
+      "id": "687fb4a53b433acd1a619233303c8c77c64a4dcdad53f2fa7610cecc6b905681",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "编程时代变迁",
-      "summary": "AI已能编写大量软件，开发者对此态度分化。但编程只是软件开发的一个阶段。",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
+      "title": "比哈尔“金人”的奢靡生活",
+      "summary": "短片以讽刺视角展现比哈尔“金人”数日生活，折射人们对奢华与地位的迷恋。",
+      "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india"
     },
     {
-      "id": "8ce45925c1cf169f14933980e26f0100961e85bed2d5988de0a53f9a9f8feeba",
+      "id": "e956527b70c8d6126a5cce18facb519bb4b8a73abb1208f2fced5c696e582d1a",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "每日漫画：12月1日星期二",
-      "summary": "该漫画以最新新闻和时事为素材进行创作。",
-      "url": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-1st-apology-notes"
+      "title": "迈克尔·凯恩是谁陷害的？",
+      "summary": "回顾演员迈克尔·凯恩的独特视野与演艺生涯。",
+      "url": "https://www.newyorker.com/cartoons/blitts-kvetchbook/who-framed-michael-caine"
     },
     {
-      "id": "2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638",
+      "id": "b09a78c4eeaf60080b4a2cac21e7fa28f47a6fb1c4cc5635e6676f5c84362911",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "构建下一代认知网络",
-      "summary": "传统二进制计算难以应对智能体AI等模糊概率性任务，需构建新型认知网络。",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+      "title": "可再生能源如何协同降低电力成本",
+      "summary": "风能与太阳能因间歇性供电存在局限，但二者优势互补可提升供电稳定性。通过协同合作，有望实现更廉价、更可靠的清洁电力供应。",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
     },
     {
-      "id": "fbdc02e0bded591a05a98ec7b0905bc8a3c6fd09ce3d545165919f775a63e540",
+      "id": "e250addf7835ab92e730dd0a673693d8c5b2a7ecd78500369d93dff99736bdd1",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "谷歌扩展出版商工具",
-      "summary": "谷歌扩展“收藏”功能和出版商资料，并推出AI搜索流量的详细分析工具，以帮助出版商应对搜索流量下降。",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+      "title": "Spotify听歌报告“音频双胞胎”匹配网站上线",
+      "summary": "数千名Spotify用户正使用一款非官方匹配工具寻找音乐灵魂伴侣。",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
     }
   ]
 }
