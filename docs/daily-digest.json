@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-02T21:34:59Z",
-  "reportDate": "2026-12-03",
+  "generatedAt": "2026-12-04T01:06:41Z",
+  "reportDate": "2026-12-04",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "b4f72a7bd5a7a5c9fba87782b64d2f1003164f43f2d2d85d1a706fc76cfd1376",
+      "id": "c2a9ee1f48c6c8a7ef1a497aec6cd5e4b68839618d18212dc0903c2346fd90e1",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "气候塑造北温带植物群落性状-物候关系",
-      "summary": "研究发现北半球植物群落空间物候格局与功能性状的关联随气候而变化，仅凭气候和粗略植被分类难以解释大尺度物候模式。",
-      "url": "https://www.nature.com/articles/s41559-026-03252-6"
+      "title": "候鸟面临多重威胁",
+      "summary": "候鸟在全年生命周期和迁徙路线上面临多重威胁，保护它们需要国际协同努力。",
+      "url": "https://www.nature.com/articles/s41559-026-03268-y"
     },
     {
       "id": "a3bdda827fa2cc4038425a5de3f381d9068fddc5c9abbfc1a5c79a214fdad21b",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "月球土壤种出土豆",
-      "summary": "科学家在模拟月壤中添加30%蚯蚓堆肥后成功种植土豆，其生长效果与地球土壤相当，且营养价值未下降，天然毒素无明显增加。",
+      "title": "月球土种土豆获突破",
+      "summary": "科学家在模拟月壤中添加30%蚯蚓堆肥后成功种植土豆，其生长效果与地球土壤相当，且营养品质保持稳定，天然毒素未见显著增加。该NASA资助研究为未来宇航员利用月壤和回收有机废物自种食物提供了可行方案。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
     },
     {
-      "id": "3b355d446a3a1bc5ca42f7664e297270ab335dd7e3d51c745761777c1991285f",
+      "id": "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "鲁比奥警告乌克兰战争或蔓延至他国",
-      "summary": "美国国务卿在布鲁塞尔北约峰会上发言，盟友日益担忧敌对行动可能蔓延至北约领土。",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+      "title": "黄仁勋参议院听证会遭尖锐质询",
+      "summary": "英伟达CEO黄仁勋在美参议院听证会上遭议员激烈质询，涉及AI芯片走私入华、其与一名疑似中国间谍的绯闻及国家安全担忧等议题。",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "687fb4a53b433acd1a619233303c8c77c64a4dcdad53f2fa7610cecc6b905681",
+      "id": "7ec981b0e5750202c4321062afef9e212636c63ea6f197b9e7fd34ce55ed8067",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "比哈尔“金人”的奢靡生活",
-      "summary": "短片以讽刺视角展现比哈尔“金人”数日生活，折射人们对奢华与地位的迷恋。",
-      "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india"
+      "title": "水泥的人民史",
+      "summary": "档案影像结合当地传说，讲述加州达文波特水泥新兴城镇的历史，探讨水泥是否如“魔法粉尘”般塑造了人们的生活。",
+      "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"
     },
     {
-      "id": "e956527b70c8d6126a5cce18facb519bb4b8a73abb1208f2fced5c696e582d1a",
+      "id": "e4f02256673f6e708ba71d521013e66d4677b7863db4bd1f2de50d4366919d99",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "迈克尔·凯恩是谁陷害的？",
-      "summary": "回顾演员迈克尔·凯恩的独特视野与演艺生涯。",
-      "url": "https://www.newyorker.com/cartoons/blitts-kvetchbook/who-framed-michael-caine"
+      "title": "黄仁勋国会山风波",
+      "summary": "英伟达CEO黄仁勋本周在国会接受质询，特朗普总统则力挺称其如“贝比·鲁斯”，不论喜不喜欢。",
+      "url": "https://www.newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill"
     },
     {
-      "id": "b09a78c4eeaf60080b4a2cac21e7fa28f47a6fb1c4cc5635e6676f5c84362911",
+      "id": "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "可再生能源如何协同降低电力成本",
-      "summary": "风能与太阳能因间歇性供电存在局限，但二者优势互补可提升供电稳定性。通过协同合作，有望实现更廉价、更可靠的清洁电力供应。",
-      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
+      "title": "AI规模化治理的再思考",
+      "summary": "文章以“好设计几乎无感”为引，指出AI规模化治理应追求无缝体验，从蓝图阶段就将治理嵌入系统设计，而非事后补救。",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
     },
     {
-      "id": "e250addf7835ab92e730dd0a673693d8c5b2a7ecd78500369d93dff99736bdd1",
+      "id": "1810fbfb37b830e4fb35e6a1ff524cc8072625a6c3adea53f1f9e26cce22f9c1",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Spotify听歌报告“音频双胞胎”匹配网站上线",
-      "summary": "数千名Spotify用户正使用一款非官方匹配工具寻找音乐灵魂伴侣。",
-      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
+      "title": "普信集团募资8.8亿美元投资晚期初创企业",
+      "summary": "普信集团募集约8.8亿美元，专项投资Anthropic、Databricks等上市前大型初创企业。",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     }
   ]
 }
