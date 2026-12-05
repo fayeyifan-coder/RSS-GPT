@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-04T01:06:41Z",
-  "reportDate": "2026-12-04",
+  "generatedAt": "2026-12-05T07:48:28Z",
+  "reportDate": "2026-12-05",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "c2a9ee1f48c6c8a7ef1a497aec6cd5e4b68839618d18212dc0903c2346fd90e1",
+      "id": "a0a0b7bff1d5794043908751b223aab8a630fbafd8b09eab524c605138af1ba7",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "候鸟面临多重威胁",
-      "summary": "候鸟在全年生命周期和迁徙路线上面临多重威胁，保护它们需要国际协同努力。",
-      "url": "https://www.nature.com/articles/s41559-026-03268-y"
+      "title": "印尼泥炭地管理应促经济而非火灾",
+      "summary": "印尼泥炭地管理与恢复政策应推动经济发展而非引发火灾，需平衡生态保护与经济利益。",
+      "url": "https://www.nature.com/articles/s41559-026-03259-z"
     },
     {
-      "id": "a3bdda827fa2cc4038425a5de3f381d9068fddc5c9abbfc1a5c79a214fdad21b",
+      "id": "ead0aba9bf99968f25b85bc3961a807da9ea097f4d89207846902d5280198d39",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "月球土种土豆获突破",
-      "summary": "科学家在模拟月壤中添加30%蚯蚓堆肥后成功种植土豆，其生长效果与地球土壤相当，且营养品质保持稳定，天然毒素未见显著增加。该NASA资助研究为未来宇航员利用月壤和回收有机废物自种食物提供了可行方案。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+      "title": "鹰捕食大型狒狒或改写人类进化史",
+      "summary": "研究发现鹰会捕食体型堪比早期人类祖先的成年狒狒，颠覆了灵长类天敌的传统认知，表明来自空中的致命威胁可能推动了人类合作与交流的进化。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
     },
     {
-      "id": "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
+      "id": "bfdb02c04794e9c2ead19a2c57d8571c43debe3ab59f0f0330d0899e04e11d82",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "黄仁勋参议院听证会遭尖锐质询",
-      "summary": "英伟达CEO黄仁勋在美参议院听证会上遭议员激烈质询，涉及AI芯片走私入华、其与一名疑似中国间谍的绯闻及国家安全担忧等议题。",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+      "title": "黄仁勋闭门作证逾250次称“不记得”或“不知道”",
+      "summary": "新公布的笔录显示，英伟达CEO黄仁勋在近12小时的作证中138次表示“不记得”，122次表示“不知道”。",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "7ec981b0e5750202c4321062afef9e212636c63ea6f197b9e7fd34ce55ed8067",
+      "id": "907cc0af4675d67b826dc8b9739bbdfc06875f233e95f365aa66c1448ab96516",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "水泥的人民史",
-      "summary": "档案影像结合当地传说，讲述加州达文波特水泥新兴城镇的历史，探讨水泥是否如“魔法粉尘”般塑造了人们的生活。",
-      "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"
+      "title": "癫痫发作瓦解自我意识却保留觉察",
+      "summary": "作者韦布·赖特在癫痫发作中经历自我感消散但意识仍存，多年后一位哲学家帮助他理解了那一瞥之见的意义。",
+      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
     },
     {
-      "id": "e4f02256673f6e708ba71d521013e66d4677b7863db4bd1f2de50d4366919d99",
+      "id": "1a771e17d0b1298e48af7a10f1f7e91ff40b9fbd57b0ded2eab92b5b843c101f",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "黄仁勋国会山风波",
-      "summary": "英伟达CEO黄仁勋本周在国会接受质询，特朗普总统则力挺称其如“贝比·鲁斯”，不论喜不喜欢。",
-      "url": "https://www.newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill"
+      "title": "黄仁勋国会作证与间谍活动新时代",
+      "summary": "英伟达CEO在国会山遭严厉质询，凸显特朗普政府严重弱点，使国家安全面临前所未有威胁。",
+      "url": "https://www.newyorker.com/podcast/political-scene/jensen-huangs-testimony-and-the-new-era-of-espionage"
     },
     {
-      "id": "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
+      "id": "a0322f39a057767883363c162e0f8e71e7c6f809379e84d0807c6eb4caec97b7",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "AI规模化治理的再思考",
-      "summary": "文章以“好设计几乎无感”为引，指出AI规模化治理应追求无缝体验，从蓝图阶段就将治理嵌入系统设计，而非事后补救。",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+      "title": "太空呼吸引擎与AI制药新趋势",
+      "summary": "低轨卫星竞赛升温，吸气式引擎争夺超低地球轨道优势；同时AI正加速渗透制药行业，改变药物研发格局。",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     },
     {
-      "id": "1810fbfb37b830e4fb35e6a1ff524cc8072625a6c3adea53f1f9e26cce22f9c1",
+      "id": "39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "普信集团募资8.8亿美元投资晚期初创企业",
-      "summary": "普信集团募集约8.8亿美元，专项投资Anthropic、Databricks等上市前大型初创企业。",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+      "title": "英伟达承认管理层问题致财报延迟",
+      "summary": "英伟达在SEC文件中将季报延迟归因于“高层基调”问题，承认管理层存在缺陷，同时黄仁勋相关调查仍在进行中。",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     }
   ]
 }
