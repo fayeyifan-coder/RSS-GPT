@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-05T07:48:28Z",
-  "reportDate": "2026-12-05",
+  "generatedAt": "2026-12-06T07:35:56Z",
+  "reportDate": "2026-12-06",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
       "id": "a0a0b7bff1d5794043908751b223aab8a630fbafd8b09eab524c605138af1ba7",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "印尼泥炭地管理应促经济而非火灾",
-      "summary": "印尼泥炭地管理与恢复政策应推动经济发展而非引发火灾，需平衡生态保护与经济利益。",
+      "title": "印尼泥炭地管理应促经济而非助火患",
+      "summary": "印尼泥炭地管理与恢复政策应兼顾经济发展与防火，避免政策激励反而加剧火灾风险。",
       "url": "https://www.nature.com/articles/s41559-026-03259-z"
     },
     {
@@ -22,28 +22,28 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
     },
     {
-      "id": "bfdb02c04794e9c2ead19a2c57d8571c43debe3ab59f0f0330d0899e04e11d82",
+      "id": "a3442e871461726fdd00d96ae67484f3a1b2ec8f77cc366168693d875c9950d8",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "黄仁勋闭门作证逾250次称“不记得”或“不知道”",
-      "summary": "新公布的笔录显示，英伟达CEO黄仁勋在近12小时的作证中138次表示“不记得”，122次表示“不知道”。",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+      "title": "以色列称夜袭加沙 targeting 哈马斯军事首领",
+      "summary": "以色列称对加沙发动夜间空袭，目标为哈马斯军事首领纳菲兹·萨比赫，他是加沙战争爆发以来哈马斯军事 wing 的第五任负责人，目前尚不清楚其是否在袭击中身亡。",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "907cc0af4675d67b826dc8b9739bbdfc06875f233e95f365aa66c1448ab96516",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "癫痫发作瓦解自我意识却保留觉察",
-      "summary": "作者韦布·赖特在癫痫发作中经历自我感消散但意识仍存，多年后一位哲学家帮助他理解了那一瞥之见的意义。",
+      "title": "癫痫消解自我意识却保留觉知",
+      "summary": "作者韦布·赖特在文中描述了一次癫痫发作如何消解了他的自我感，但意识仍然存在。多年后，一位哲学家的思想帮助他理解了那次经历中所窥见的东西。文章刊于Aeon。",
       "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
     },
     {
-      "id": "1a771e17d0b1298e48af7a10f1f7e91ff40b9fbd57b0ded2eab92b5b843c101f",
+      "id": "680059dce92d6e1108bd7ad368a12ce35145a1b8474d99836a370f43dd04fc30",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "黄仁勋国会作证与间谍活动新时代",
-      "summary": "英伟达CEO在国会山遭严厉质询，凸显特朗普政府严重弱点，使国家安全面临前所未有威胁。",
-      "url": "https://www.newyorker.com/podcast/political-scene/jensen-huangs-testimony-and-the-new-era-of-espionage"
+      "title": "以色列权力之路",
+      "summary": "甘茨·艾森科特的妥协政治或助其最终取代内塔尼亚胡。",
+      "url": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
     },
     {
       "id": "a0322f39a057767883363c162e0f8e71e7c6f809379e84d0807c6eb4caec97b7",
@@ -54,12 +54,12 @@
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     },
     {
-      "id": "39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
+      "id": "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "英伟达承认管理层问题致财报延迟",
-      "summary": "英伟达在SEC文件中将季报延迟归因于“高层基调”问题，承认管理层存在缺陷，同时黄仁勋相关调查仍在进行中。",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      "title": "OpenAI与Anthropic称新发现的加密漏洞“不构成直接威胁”",
+      "summary": "OpenAI和Anthropic发布联合声明，回应近期引发联邦安全机构警觉的研究，称新发现的加密漏洞目前不构成直接威胁。",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
   ]
 }
