@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-06T07:35:56Z",
-  "reportDate": "2026-12-06",
+  "generatedAt": "2026-12-07T08:15:48Z",
+  "reportDate": "2026-12-07",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
@@ -10,7 +10,7 @@
       "category": "生态与鸟类",
       "source": "Nature Ecology",
       "title": "印尼泥炭地管理应促经济而非助火患",
-      "summary": "印尼泥炭地管理与恢复政策应兼顾经济发展与防火，避免政策激励反而加剧火灾风险。",
+      "summary": "印尼泥炭地管理与恢复政策应兼顾经济发展与防火，避免政策助长火灾风险。",
       "url": "https://www.nature.com/articles/s41559-026-03259-z"
     },
     {
@@ -18,48 +18,48 @@
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
       "title": "鹰捕食大型狒狒或改写人类进化史",
-      "summary": "研究发现鹰会捕食体型堪比早期人类祖先的成年狒狒，颠覆了灵长类天敌的传统认知，表明来自空中的致命威胁可能推动了人类合作与交流的进化。",
+      "summary": "研究发现鹰会捕食体型堪比早期人类祖先的成年狒狒，颠覆了灵长类捕食者的传统认知，表明来自空中的致命威胁可能推动了人类合作与交流的进化。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
     },
     {
-      "id": "a3442e871461726fdd00d96ae67484f3a1b2ec8f77cc366168693d875c9950d8",
+      "id": "d7cb1ee21da2edb2b5711ca95604449ba270b3f1aaae6ec1106d47a0b7c679f7",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "以色列称夜袭加沙 targeting 哈马斯军事首领",
-      "summary": "以色列称对加沙发动夜间空袭，目标为哈马斯军事首领纳菲兹·萨比赫，他是加沙战争爆发以来哈马斯军事 wing 的第五任负责人，目前尚不清楚其是否在袭击中身亡。",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+      "title": "前以军总参谋长宣布组建政府取代内塔尼亚胡",
+      "summary": "以色列前军事总长艾森科特表示，他别无选择，只能先组建“紧急政府”，再继续谈判以扩大其执政联盟。",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "907cc0af4675d67b826dc8b9739bbdfc06875f233e95f365aa66c1448ab96516",
       "category": "人文社会",
       "source": "Aeon Essays",
       "title": "癫痫消解自我意识却保留觉知",
-      "summary": "作者韦布·赖特在文中描述了一次癫痫发作如何消解了他的自我感，但意识仍然存在。多年后，一位哲学家的思想帮助他理解了那次经历中所窥见的东西。文章刊于Aeon。",
+      "summary": "作者韦布·赖特在Aeon撰文回忆，一次癫痫发作令其自我感消散，但觉知仍然存在。多年后，一位哲学家的思想帮助他理解了当时所窥见的意识状态。",
       "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
     },
     {
-      "id": "680059dce92d6e1108bd7ad368a12ce35145a1b8474d99836a370f43dd04fc30",
+      "id": "d5c3150e9130b98552162c819508d336ffc35eb6565bd6b3516c93f48e55df24",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "以色列权力之路",
-      "summary": "甘茨·艾森科特的妥协政治或助其最终取代内塔尼亚胡。",
-      "url": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
+      "title": "舒默的退出策略",
+      "summary": "参议院多数党领袖宣布不寻求2028年连任，他与民主党在此之前能有何作为？",
+      "url": "https://www.newyorker.com/news/the-political-scene/chuck-schumers-exit-strategy"
     },
     {
       "id": "a0322f39a057767883363c162e0f8e71e7c6f809379e84d0807c6eb4caec97b7",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
       "title": "太空呼吸引擎与AI制药新趋势",
-      "summary": "低轨卫星竞赛升温，吸气式引擎争夺超低地球轨道优势；同时AI正加速渗透制药行业，改变药物研发格局。",
+      "summary": "低轨卫星竞赛升温，吸气式引擎争夺极低地球轨道优势；同时AI正加速渗透制药行业，改变药物研发格局。",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     },
     {
-      "id": "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
+      "id": "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "OpenAI与Anthropic称新发现的加密漏洞“不构成直接威胁”",
-      "summary": "OpenAI和Anthropic发布联合声明，回应近期引发联邦安全机构警觉的研究，称新发现的加密漏洞目前不构成直接威胁。",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      "title": "Anything停止AI应用构建服务",
+      "summary": "估值达1亿美元一年后，Vibe-coding初创公司Anything关闭其AI应用构建器，并建议客户迁移至竞争对手Replit。",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
     }
   ]
 }
