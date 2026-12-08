@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-07T08:15:48Z",
-  "reportDate": "2026-12-07",
+  "generatedAt": "2026-12-08T10:56:36Z",
+  "reportDate": "2026-12-08",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "a0a0b7bff1d5794043908751b223aab8a630fbafd8b09eab524c605138af1ba7",
+      "id": "ce88dd047125589297d34617e3c46be7bfff06e3ff95977190d6e894a8db61f1",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "印尼泥炭地管理应促经济而非助火患",
-      "summary": "印尼泥炭地管理与恢复政策应兼顾经济发展与防火，避免政策助长火灾风险。",
-      "url": "https://www.nature.com/articles/s41559-026-03259-z"
+      "title": "恐龙与现代生态系统营养级相似",
+      "summary": "研究利用牙釉质氮同位素重建晚白垩世和晚侏罗世恐龙的食性与营养生态，发现其营养结构与现代及上新世哺乳动物群落高度相似。",
+      "url": "https://www.nature.com/articles/s41559-026-03248-2"
     },
     {
       "id": "ead0aba9bf99968f25b85bc3961a807da9ea097f4d89207846902d5280198d39",
@@ -22,44 +22,44 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
     },
     {
-      "id": "d7cb1ee21da2edb2b5711ca95604449ba270b3f1aaae6ec1106d47a0b7c679f7",
+      "id": "ba8f0df3ef454fe15a57466ae8f93a26c1168d58ced70fcdd3bbe7976e60ddcb",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "前以军总参谋长宣布组建政府取代内塔尼亚胡",
-      "summary": "以色列前军事总长艾森科特表示，他别无选择，只能先组建“紧急政府”，再继续谈判以扩大其执政联盟。",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+      "title": "德国极右翼AfD逼近执政 东部州议员关键投票",
+      "summary": "德国选择党有望在萨克森-安哈尔特州首次组建地区政府，反对者正紧急设法阻止。",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "907cc0af4675d67b826dc8b9739bbdfc06875f233e95f365aa66c1448ab96516",
+      "id": "f7e2cd883b3ddeebf7c3d24b1ede0bf850bea222b0d2492a0ddeeb6940a0616e",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "癫痫消解自我意识却保留觉知",
-      "summary": "作者韦布·赖特在Aeon撰文回忆，一次癫痫发作令其自我感消散，但觉知仍然存在。多年后，一位哲学家的思想帮助他理解了当时所窥见的意识状态。",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+      "title": "草根织艺",
+      "summary": "原住民艺术家以耐心与技艺将普通草叶化为艺术品，Aeon视频呈现这一创作过程。",
+      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"
     },
     {
-      "id": "d5c3150e9130b98552162c819508d336ffc35eb6565bd6b3516c93f48e55df24",
+      "id": "b07d66e8d05287c59400b521d77e47ce9d10a1a5a5413a00520a39db8abfe63b",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "舒默的退出策略",
-      "summary": "参议院多数党领袖宣布不寻求2028年连任，他与民主党在此之前能有何作为？",
-      "url": "https://www.newyorker.com/news/the-political-scene/chuck-schumers-exit-strategy"
+      "title": "文化扁平化进入AI时代",
+      "summary": "2026年，人们渴望超越数字化千篇一律的相遇，但互联网却不断将我们引向文化的死胡同。",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era"
     },
     {
-      "id": "a0322f39a057767883363c162e0f8e71e7c6f809379e84d0807c6eb4caec97b7",
+      "id": "7f28bce2590480aaf81af06d77ea15e8f9cca8c45e4627b5824a189a55ceb342",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "太空呼吸引擎与AI制药新趋势",
-      "summary": "低轨卫星竞赛升温，吸气式引擎争夺极低地球轨道优势；同时AI正加速渗透制药行业，改变药物研发格局。",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+      "title": "复古科技为何主流化",
+      "summary": "年轻一代热衷老式电脑和游戏机，YouTuber Kari Lawler靠改装80年代设备吸粉十万，怀旧科技正从小众走向主流。",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
     },
     {
-      "id": "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
+      "id": "f4bbeef1469b43ded7e2ab83a1d5dd7ae9c2e6f80c294b18a614efdb33071c13",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Anything停止AI应用构建服务",
-      "summary": "估值达1亿美元一年后，Vibe-coding初创公司Anything关闭其AI应用构建器，并建议客户迁移至竞争对手Replit。",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      "title": "Instinct与DoorDash合作推出AI代理配送",
+      "summary": "Instinct与DoorDash达成合作，将AI代理引入外卖配送，用户有望让AI代为下单。此举或推动食品配送自动化进入新阶段。",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
     }
   ]
 }
