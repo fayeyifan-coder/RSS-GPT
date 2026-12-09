@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-08T10:56:36Z",
-  "reportDate": "2026-12-08",
+  "generatedAt": "2026-12-09T11:24:50Z",
+  "reportDate": "2026-12-09",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "ce88dd047125589297d34617e3c46be7bfff06e3ff95977190d6e894a8db61f1",
+      "id": "12e085b64d503ee9cefc5e88dedead0f50d69b166179b448d04aefa24879c722",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "恐龙与现代生态系统营养级相似",
-      "summary": "研究利用牙釉质氮同位素重建晚白垩世和晚侏罗世恐龙的食性与营养生态，发现其营养结构与现代及上新世哺乳动物群落高度相似。",
-      "url": "https://www.nature.com/articles/s41559-026-03248-2"
+      "title": "追求保护覆盖率的毒酒杯",
+      "summary": "新估算显示全球陆地保护面积接近30%目标，但过度关注数字指标掩盖了保护地选址与实际成效的持续缺陷。",
+      "url": "https://www.nature.com/articles/s41559-026-03269-x"
     },
     {
-      "id": "ead0aba9bf99968f25b85bc3961a807da9ea097f4d89207846902d5280198d39",
+      "id": "8d37bdbc0f362f94171340161328f80f2e9f788505bb67f0aa7f42ea82eeaa8e",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "鹰捕食大型狒狒或改写人类进化史",
-      "summary": "研究发现鹰会捕食体型堪比早期人类祖先的成年狒狒，颠覆了灵长类捕食者的传统认知，表明来自空中的致命威胁可能推动了人类合作与交流的进化。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+      "title": "土卫二或让外星生命更易被发现",
+      "summary": "土卫二隐藏海洋的液滴在冻结碎裂时会将化合物分离浓缩到个别冰粒中，若冰壳下存在生命，其分子信号或集中在少数这类粒子上，使搜寻外星生命更容易。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
     },
     {
-      "id": "ba8f0df3ef454fe15a57466ae8f93a26c1168d58ced70fcdd3bbe7976e60ddcb",
+      "id": "b6f7d6d4d5f93ecb20405cbda19dbb5764b76a2ece13a3366c178bdbe0c5af0c",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "德国极右翼AfD逼近执政 东部州议员关键投票",
-      "summary": "德国选择党有望在萨克森-安哈尔特州首次组建地区政府，反对者正紧急设法阻止。",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+      "title": "伊朗因流感爆发和天然气短缺实施公共停摆",
+      "summary": "伊朗领导人警告民众，由于美国对其天然气基础设施的打击，今年冬天将更加艰难。",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f7e2cd883b3ddeebf7c3d24b1ede0bf850bea222b0d2492a0ddeeb6940a0616e",
+      "id": "bd8f451539473f13c2cf39a87924e4c8e94bd1b051bf425dd3b28bb9f8e29d14",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "草根织艺",
-      "summary": "原住民艺术家以耐心与技艺将普通草叶化为艺术品，Aeon视频呈现这一创作过程。",
-      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"
+      "title": "绿色阿拉伯之谜",
+      "summary": "古人类在阿拉伯半岛“空白之地”的迁徙表明，他们追寻的不仅是适宜的气候，还有更多未知因素。",
+      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
     },
     {
-      "id": "b07d66e8d05287c59400b521d77e47ce9d10a1a5a5413a00520a39db8abfe63b",
+      "id": "d256a3427c7894b67b09618da80c0d8120540fe03eed48d7e6ab4f938ef357f3",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "文化扁平化进入AI时代",
-      "summary": "2026年，人们渴望超越数字化千篇一律的相遇，但互联网却不断将我们引向文化的死胡同。",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era"
+      "title": "戈尔丁《性依赖的叙事曲》：记录与诱惑",
+      "summary": "南·戈尔丁的幻灯片秀早于Instagram信息流数十年，以开创性、未经修饰的私人生活影像流，记录并诱惑观者。",
+      "url": "https://www.newyorker.com/culture/touchstones/nan-goldins-ballad-of-sexual-dependency"
     },
     {
-      "id": "7f28bce2590480aaf81af06d77ea15e8f9cca8c45e4627b5824a189a55ceb342",
+      "id": "bf46f0cae61eb4cb5abd6f6f0da1b2ecde93da589d42ea64c7307c051249b3b4",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "复古科技为何主流化",
-      "summary": "年轻一代热衷老式电脑和游戏机，YouTuber Kari Lawler靠改装80年代设备吸粉十万，怀旧科技正从小众走向主流。",
-      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+      "title": "Niantic推出真实世界AI模型Vega",
+      "summary": "Niantic Spatial发布AI模型Vega，可将照片和传感器数据快速转化为精确的真实世界3D地图，速度远超以往。该公司由热门手游《宝可梦Go》开发商Niantic分拆而来，称该模型将帮助机器在真实世界中导航。",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
     },
     {
-      "id": "f4bbeef1469b43ded7e2ab83a1d5dd7ae9c2e6f80c294b18a614efdb33071c13",
+      "id": "b3ffb9d79534c2ed8561d9a1a9d4823fdfdf46a8cfd973774037afc8cbd5a480",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Instinct与DoorDash合作推出AI代理配送",
-      "summary": "Instinct与DoorDash达成合作，将AI代理引入外卖配送，用户有望让AI代为下单。此举或推动食品配送自动化进入新阶段。",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+      "title": "Realta聚变公司突破关键热阈值",
+      "summary": "Realta Fusion在聚变发电道路上达成重要里程碑，实现了使更高温度更易达到的关键热阈值突破。聚变发电的核心在于热量，此次进展为建造聚变发电厂奠定基础。",
+      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
     }
   ]
 }
