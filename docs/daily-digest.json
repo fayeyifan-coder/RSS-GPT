@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-09T11:24:50Z",
-  "reportDate": "2026-12-09",
+  "generatedAt": "2026-12-10T14:29:33Z",
+  "reportDate": "2026-12-10",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
       "id": "12e085b64d503ee9cefc5e88dedead0f50d69b166179b448d04aefa24879c722",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "追求保护覆盖率的毒酒杯",
-      "summary": "新估算显示全球陆地保护面积接近30%目标，但过度关注数字指标掩盖了保护地选址与实际成效的持续缺陷。",
+      "title": "全球保护覆盖率目标背后的隐忧",
+      "summary": "未统计保护区的估算显示全球土地保护率已接近30%，但过度聚焦这一数字目标掩盖了保护地选址与实际成效方面的持续缺陷。",
       "url": "https://www.nature.com/articles/s41559-026-03269-x"
     },
     {
-      "id": "8d37bdbc0f362f94171340161328f80f2e9f788505bb67f0aa7f42ea82eeaa8e",
+      "id": "deb2db0c6c74a348644f7de766903fd3f18ea3f7addbd7c22c925a0f3670bf17",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "土卫二或让外星生命更易被发现",
-      "summary": "土卫二隐藏海洋的液滴在冻结碎裂时会将化合物分离浓缩到个别冰粒中，若冰壳下存在生命，其分子信号或集中在少数这类粒子上，使搜寻外星生命更容易。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+      "title": "现代汽车排放更清洁却暗含有毒物质",
+      "summary": "研究发现清洁车辆技术存在隐性代价：随着总排放量下降，潜在有害化学物质在尾气中所占比例反而上升。令人意外的是，一款测试的混合动力车在特定驾驶条件下，某些有毒污染物排放量及估计健康风险均显著高于同类传统汽车。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm"
     },
     {
-      "id": "b6f7d6d4d5f93ecb20405cbda19dbb5764b76a2ece13a3366c178bdbe0c5af0c",
+      "id": "3b054753dc36460bc6fbbba4d55f8afcb563b2a391f14291dcde16196616d115",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "伊朗因流感爆发和天然气短缺实施公共停摆",
-      "summary": "伊朗领导人警告民众，由于美国对其天然气基础设施的打击，今年冬天将更加艰难。",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+      "title": "以色列议会将批准新政府 艾森科特取代内塔尼亚胡出任总理",
+      "summary": "以色列议会预计周四对新政府进行信任投票，甘茨领导的蓝白党与利库德集团达成轮替协议，艾森科特只需简单多数即可罢免以色列任职最长的总理内塔尼亚胡。",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bd8f451539473f13c2cf39a87924e4c8e94bd1b051bf425dd3b28bb9f8e29d14",
+      "id": "e12b4d8018a3661f3ffa18b0653c340b2a257d538f3413a9b735fec8669ddd2f",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "绿色阿拉伯之谜",
-      "summary": "古人类在阿拉伯半岛“空白之地”的迁徙表明，他们追寻的不仅是适宜的气候，还有更多未知因素。",
-      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
+      "title": "西藏尼姑助亡者转世",
+      "summary": "西藏尼姑们通过劳作、祈祷和昼夜不灭的灯火，帮助亡者踏上转世之路。这段Aeon视频记录了她们的日常修行与信仰实践。",
+      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
     },
     {
-      "id": "d256a3427c7894b67b09618da80c0d8120540fe03eed48d7e6ab4f938ef357f3",
+      "id": "5d0df89cdc173f3501f697c83a169307ce897a720a926c8989ac9344292eabbf",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "戈尔丁《性依赖的叙事曲》：记录与诱惑",
-      "summary": "南·戈尔丁的幻灯片秀早于Instagram信息流数十年，以开创性、未经修饰的私人生活影像流，记录并诱惑观者。",
-      "url": "https://www.newyorker.com/culture/touchstones/nan-goldins-ballad-of-sexual-dependency"
+      "title": "《无事生非》舞池版",
+      "summary": "杰米·劳埃德改编的莎剧滑稽有趣；苏西·米勒的《除此之外》既疯狂又令人心碎。",
+      "url": "https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway"
     },
     {
-      "id": "bf46f0cae61eb4cb5abd6f6f0da1b2ecde93da589d42ea64c7307c051249b3b4",
+      "id": "79ef3913df7194ed298ca81d59a8a08e73e4cda17fe5684c249b46d5c5ebf1f7",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "Niantic推出真实世界AI模型Vega",
-      "summary": "Niantic Spatial发布AI模型Vega，可将照片和传感器数据快速转化为精确的真实世界3D地图，速度远超以往。该公司由热门手游《宝可梦Go》开发商Niantic分拆而来，称该模型将帮助机器在真实世界中导航。",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+      "title": "AI末日预测与加油站终结",
+      "summary": "AI Futures Project曾发布报告《AI 2027》预测AI发展进程，本文核查其预测是否如期推进；同时探讨加油站走向终结的趋势。",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
     },
     {
-      "id": "b3ffb9d79534c2ed8561d9a1a9d4823fdfdf46a8cfd973774037afc8cbd5a480",
+      "id": "7e5563f60e0ebe3ea86d1bfa5235ed596d7ac843ae743cae85d29638addcdbc5",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Realta聚变公司突破关键热阈值",
-      "summary": "Realta Fusion在聚变发电道路上达成重要里程碑，实现了使更高温度更易达到的关键热阈值突破。聚变发电的核心在于热量，此次进展为建造聚变发电厂奠定基础。",
-      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
+      "title": "特斯拉超充老将融资2000万美元",
+      "summary": "Hubber在伦敦建设会员制超快充站点PowerHubs，单桩功率最高600千瓦，服务电动车、Robotaxi及AI数据中心。",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
     }
   ]
 }
