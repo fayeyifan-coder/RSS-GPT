@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-10T14:29:33Z",
-  "reportDate": "2026-12-10",
+  "generatedAt": "2026-12-11T15:08:31Z",
+  "reportDate": "2026-12-11",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "12e085b64d503ee9cefc5e88dedead0f50d69b166179b448d04aefa24879c722",
+      "id": "25136c6ddae7033f8c30c514253105d14229df02204b70908d3a80e6a66f4b09",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "全球保护覆盖率目标背后的隐忧",
-      "summary": "未统计保护区的估算显示全球土地保护率已接近30%，但过度聚焦这一数字目标掩盖了保护地选址与实际成效方面的持续缺陷。",
-      "url": "https://www.nature.com/articles/s41559-026-03269-x"
+      "title": "澳大利亚昆士兰州可再生能源转型空间规划研究",
+      "summary": "该研究通过空间建模规划澳大利亚昆士兰州可再生能源扩张，发现若在选址时避开90%的受威胁物种分布区，到2050年仅会使电费增加不到2%，可实现低成本且不损害自然的全州能源转型。",
+      "url": "https://www.nature.com/articles/s41559-026-03241-9"
     },
     {
       "id": "deb2db0c6c74a348644f7de766903fd3f18ea3f7addbd7c22c925a0f3670bf17",
@@ -22,44 +22,44 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm"
     },
     {
-      "id": "3b054753dc36460bc6fbbba4d55f8afcb563b2a391f14291dcde16196616d115",
+      "id": "72478cf7fc76db5015f52e82b3b2af6ca0e04f6457d88be3347d628ed43d7f05",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "以色列议会将批准新政府 艾森科特取代内塔尼亚胡出任总理",
-      "summary": "以色列议会预计周四对新政府进行信任投票，甘茨领导的蓝白党与利库德集团达成轮替协议，艾森科特只需简单多数即可罢免以色列任职最长的总理内塔尼亚胡。",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+      "title": "基辅市中心汽车炸弹致三名乌高级军官死亡",
+      "summary": "乌准将谢尔希·西尔琴科在基辅市中心汽车炸弹袭击中身亡，系乌12年来最高级别阵亡军官，系列致命袭击凸显乌安全形势严峻。",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e12b4d8018a3661f3ffa18b0653c340b2a257d538f3413a9b735fec8669ddd2f",
+      "id": "6173939883f4e0280cf057d8104ba07602aeeaaf3ddca95079894b92d46beb2f",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "西藏尼姑助亡者转世",
-      "summary": "西藏尼姑们通过劳作、祈祷和昼夜不灭的灯火，帮助亡者踏上转世之路。这段Aeon视频记录了她们的日常修行与信仰实践。",
-      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
+      "title": "马赫与普朗克的世纪之争或将落幕",
+      "summary": "物理学旨在描述实在还是仅描述观测？马赫与普朗克关于此的激烈争论或终有定论。",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
     },
     {
-      "id": "5d0df89cdc173f3501f697c83a169307ce897a720a926c8989ac9344292eabbf",
+      "id": "d257db7421b146491b1382606a258e8726fc6394e4de68c68c3539c4a05e669a",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "《无事生非》舞池版",
-      "summary": "杰米·劳埃德改编的莎剧滑稽有趣；苏西·米勒的《除此之外》既疯狂又令人心碎。",
-      "url": "https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway"
+      "title": "2026年十佳电视剧",
+      "summary": "流媒体大战之后，仍有雄心勃勃、发人深省的剧情剧和喜剧问世，映照出我们所处的世界。",
+      "url": "https://www.newyorker.com/culture/2026-in-review/the-best-ten-tv-shows-of-2026"
     },
     {
-      "id": "79ef3913df7194ed298ca81d59a8a08e73e4cda17fe5684c249b46d5c5ebf1f7",
+      "id": "0dc7315e27f72312e4a9b6d973cf08c622f41830c38246679b7c004ea416e05e",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "AI末日预测与加油站终结",
-      "summary": "AI Futures Project曾发布报告《AI 2027》预测AI发展进程，本文核查其预测是否如期推进；同时探讨加油站走向终结的趋势。",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+      "title": "AI进军试管婴儿领域效果存疑",
+      "summary": "AI正快速渗透医疗领域，甚至可能辅助生育，但其在试管婴儿中的实际效果尚不明确。与此同时，英伟达推出反走私计划，打击芯片非法转运。",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
     },
     {
-      "id": "7e5563f60e0ebe3ea86d1bfa5235ed596d7ac843ae743cae85d29638addcdbc5",
+      "id": "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "特斯拉超充老将融资2000万美元",
-      "summary": "Hubber在伦敦建设会员制超快充站点PowerHubs，单桩功率最高600千瓦，服务电动车、Robotaxi及AI数据中心。",
-      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+      "title": "AI代理Instinct推出自有应用",
+      "summary": "Instinct在遭WhatsApp移除前上线独立应用，Twin等AI代理初创公司同样面临被WhatsApp清退。",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
     }
   ]
 }
