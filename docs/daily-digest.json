@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-11T15:08:31Z",
-  "reportDate": "2026-12-11",
+  "generatedAt": "2026-12-12T14:49:27Z",
+  "reportDate": "2026-12-12",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
@@ -14,52 +14,52 @@
       "url": "https://www.nature.com/articles/s41559-026-03241-9"
     },
     {
-      "id": "deb2db0c6c74a348644f7de766903fd3f18ea3f7addbd7c22c925a0f3670bf17",
+      "id": "5abbf2359cbf25612d25f2681a937a8b46a369c7541d32c264d335ed6e9bdb87",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "现代汽车排放更清洁却暗含有毒物质",
-      "summary": "研究发现清洁车辆技术存在隐性代价：随着总排放量下降，潜在有害化学物质在尾气中所占比例反而上升。令人意外的是，一款测试的混合动力车在特定驾驶条件下，某些有毒污染物排放量及估计健康风险均显著高于同类传统汽车。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm"
+      "title": "鲸鲨摄食行为揭秘",
+      "summary": "相机记录显示鲸鲨摄食方式出人意料地多样，会在研究者此前忽视的深水随意进食，这种多样策略或解释其如何在食物稀少海域繁衍生息。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
     },
     {
-      "id": "72478cf7fc76db5015f52e82b3b2af6ca0e04f6457d88be3347d628ed43d7f05",
+      "id": "896a178419f20f3c97ca490591d21308e2019d8fa0916954a0cb6da538702f02",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "基辅市中心汽车炸弹致三名乌高级军官死亡",
-      "summary": "乌准将谢尔希·西尔琴科在基辅市中心汽车炸弹袭击中身亡，系乌12年来最高级别阵亡军官，系列致命袭击凸显乌安全形势严峻。",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      "title": "塞尔维亚炸药厂爆炸致多人伤亡",
+      "summary": "塞尔维亚一炸药工厂发生爆炸，当地官员称已造成多人死亡、数百人受伤，现场画面显示爆炸瞬间冲击力巨大，事故原因及具体伤亡情况仍在进一步核实中。",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6173939883f4e0280cf057d8104ba07602aeeaaf3ddca95079894b92d46beb2f",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "马赫与普朗克的世纪之争或将落幕",
-      "summary": "物理学旨在描述实在还是仅描述观测？马赫与普朗克关于此的激烈争论或终有定论。",
+      "title": "马赫的平反？",
+      "summary": "物理学旨在描述实在，还是仅描述我们所观测到的？马赫与普朗克之间的激烈争论或许终有定论——凯瑟琳·马伦撰文，发表于Aeon。",
       "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
     },
     {
-      "id": "d257db7421b146491b1382606a258e8726fc6394e4de68c68c3539c4a05e669a",
+      "id": "13414f1b8c144b36d09a8be903bca461d29f48fb9d632c00e9727ba8cd9ac1cb",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "2026年十佳电视剧",
-      "summary": "流媒体大战之后，仍有雄心勃勃、发人深省的剧情剧和喜剧问世，映照出我们所处的世界。",
-      "url": "https://www.newyorker.com/culture/2026-in-review/the-best-ten-tv-shows-of-2026"
+      "title": "哈利·波特IP版权归属引关注",
+      "summary": "HBO新剧商业成功几乎板上钉钉，但故事灵魂归属仍存争议。",
+      "url": "https://www.newyorker.com/culture/the-weekend-essay/who-owns-harry-potter"
     },
     {
-      "id": "0dc7315e27f72312e4a9b6d973cf08c622f41830c38246679b7c004ea416e05e",
+      "id": "eaf0444475a5f74f30d489cde409d4175ea1caaed9f297166246101a0029b8bf",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "AI进军试管婴儿领域效果存疑",
-      "summary": "AI正快速渗透医疗领域，甚至可能辅助生育，但其在试管婴儿中的实际效果尚不明确。与此同时，英伟达推出反走私计划，打击芯片非法转运。",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+      "title": "暗软件工厂是未来方向",
+      "summary": "软件工厂应像现代汽车制造般注重质量而非数量，通过早期整合和自动化避免末端修补，实现高效高质量交付。",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     },
     {
-      "id": "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
+      "id": "6913132630c2d33749086e06e602d715f3f4d21f7f19ae7811eedc5f3bebae29",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "AI代理Instinct推出自有应用",
-      "summary": "Instinct在遭WhatsApp移除前上线独立应用，Twin等AI代理初创公司同样面临被WhatsApp清退。",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      "title": "Zoox联合创始人打造变形配送机器人",
+      "summary": "Hyprlabs由Tim Kentley-Klay联合创立，声称致力于一种免除客户配送费的商业模式。",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
     }
   ]
 }
