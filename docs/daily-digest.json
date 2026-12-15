@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-14T14:08:51Z",
-  "reportDate": "2026-12-14",
+  "generatedAt": "2026-12-15T19:33:28Z",
+  "reportDate": "2026-12-16",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "25136c6ddae7033f8c30c514253105d14229df02204b70908d3a80e6a66f4b09",
+      "id": "2cc6fb35ac8c947518b80c6d1150d530e09fb120424d76e5740a9499fb4f6ef5",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "澳大利亚可再生能源转型兼顾生态与成本",
-      "summary": "研究对澳大利亚昆士兰州可再生能源扩张进行空间建模，发现若在选址时避开90%的受威胁物种分布区，到2050年仅会使电费增加不到2%。",
-      "url": "https://www.nature.com/articles/s41559-026-03241-9"
+      "title": "北半球海岸有害藻华向极地迁移",
+      "summary": "研究利用20年卫星影像发现，北半球近海有害藻华分布中心每年北移约15公里，潜在暴露范围向温带和极地生态系统扩展。",
+      "url": "https://www.nature.com/articles/s41559-026-03255-3"
     },
     {
-      "id": "09fd3735bb097736e1f2c292fa799b9c6a9da2bb6f795797774e6b81904fb454",
+      "id": "803e9addcab6e6d15f6194ea8d5a49927a0076b08448260650df256ab4219f55",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "侏罗纪海怪呕吐物化石揭示深海捕猎秘密",
-      "summary": "化石呕吐物显示蛇颈龙可能在深水捕猎后游至近岸吐出无法消化的食物残渣，为这种史前海洋爬行动物的隐秘生活提供了罕见线索。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+      "title": "巨型史前蝎子化石之谜破解",
+      "summary": "科学家确认一种体长一米的史前蝎子是已知最大的蝎子，解开了持续150多年的化石谜团。该生物生活在4.15亿年前，比树木演化还早，化石证据显示它可能在水陆之间活动，其巨大体型挑战了关于史前生物巨型化原因的固有认知。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
     },
     {
-      "id": "361eab2883d63888f65963db852774913873d0d59001f4a1e56116366a5a8f45",
+      "id": "d177aaf9f4383fdaddf0a27d421a2d62135331ad6721ad41a2932e0598950962",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "中国地震致61人遇难，救援人员在严寒中搜救",
-      "summary": "甘肃地震造成建筑和房屋倒塌，据信仍有数十人被困，救援人员在严寒天气中搜寻幸存者。",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+      "title": "特朗普称结束乌克兰战争需双方配合",
+      "summary": "特朗普回应欧洲领导人对普京的批评，称结束乌克兰战争“一个巴掌拍不响”，强调需要双方共同参与。",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e7d224eecc930679ba478c31413b05316a61f92d20a10dc770f3251eb00dfe6a",
+      "id": "7901415b1572bb68bdf87d5a37b1736b02d3f0da719e5697b8f3222e44528ab5",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "森林有感知吗？",
-      "summary": "Aeon视频探讨植物智能研究，从家族网络到年龄智慧，正挑战西方科学的边界。",
-      "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"
+      "title": "蛋白质结构预测的局限",
+      "summary": "AlphaFold是AI对科学的最大贡献，但预测蛋白质形状不等于理解其折叠原因。文章探讨结构预测与机制理解之间的差距。",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
     },
     {
-      "id": "2822b94376e5617e536dec66da477d3e4e175dd7545a2d77cf2c5444b2068bcb",
+      "id": "bae68b713c6d2b39739eca54d9e7e5f38e0ac7b673469fba68406373d815d82a",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "手机晚安，手机晚安，手机晚安",
-      "summary": "文章以戏仿经典绘本《晚安，月亮》的方式讽刺当代人对手机的依赖：原书中向房间物品逐一道晚安的温馨场景，被替换成反复向手机道晚安，暗示手机已成为人们睡前最难以割舍的“陪伴”。",
-      "url": "https://www.newyorker.com/magazine/2026/12/21/if-goodnight-moon-were-written-today"
+      "title": "每日漫画：12月15日星期二",
+      "summary": "一幅针对最新新闻和时事进行调侃的漫画。",
+      "url": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-15th-your-parents"
     },
     {
-      "id": "0ff723055c28133ba347c7bcc79ac61f419e19d8bad84528d7cfd69bb7cf2cd0",
+      "id": "9e10593572c267f35dd4072165e812b126d566b9163059f99cfd02467bf15db3",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "医生时薪500美元打造AI克隆",
-      "summary": "制药公司每年斥资数十亿美元请医生做市场调研，一批初创公司正以每小时500美元报酬让医生创建AI克隆替身，用于规模化承接调研访谈，引发对数据真实性与伦理的担忧。",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+      "title": "机器人运动教学与AI克隆经济",
+      "summary": "本期通讯聚焦两大科技议题：MIT专家探讨AI已教会机器人思考，下一步需让其学会运动；同时关注AI克隆经济现象。",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
     },
     {
-      "id": "7d9bd49f7a3238b9e721524645abee59768f4c2fde17aed0c04b85fb26ae0b8c",
+      "id": "19fb4ceffd9eda628bbaa9538b9c6c66a2e9ef4c78bb5f3edb0b9d052dd54d2b",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "苹果2027年或将推出智能眼镜及多款iPhone",
-      "summary": "苹果将在iPhone问世20周年之际推出大批新产品，包括智能眼镜和多款iPhone机型。",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+      "title": "Spotify扩展有声书服务，推出30小时附加包与无限畅听目录",
+      "summary": "Spotify推出30小时有声书附加包及无限畅听目录，并新增家庭和学生订阅方案，加大与Audible的竞争力度。",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
     }
   ]
 }
