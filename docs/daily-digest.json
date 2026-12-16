@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-15T19:33:28Z",
+  "generatedAt": "2026-12-16T11:45:12Z",
   "reportDate": "2026-12-16",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "2cc6fb35ac8c947518b80c6d1150d530e09fb120424d76e5740a9499fb4f6ef5",
+      "id": "7bbd65824dcc76649497f342196a0c3bae1c831af79e22f85835356cfb364174",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "北半球海岸有害藻华向极地迁移",
-      "summary": "研究利用20年卫星影像发现，北半球近海有害藻华分布中心每年北移约15公里，潜在暴露范围向温带和极地生态系统扩展。",
-      "url": "https://www.nature.com/articles/s41559-026-03255-3"
+      "title": "近完整恐龙形态类揭示恐龙特征早期演化",
+      "summary": "《自然·生态与演化》在线发表研究，展示Lewisuchus admixtus标本，保存的解剖结构厘清其作为恐龙总目姐妹群的系统发育位置，并揭示此前被认为仅见于恐龙的特征，同时重建了该物种的夜行性与奔跑适应。",
+      "url": "https://www.nature.com/articles/s41559-026-03242-8"
     },
     {
       "id": "803e9addcab6e6d15f6194ea8d5a49927a0076b08448260650df256ab4219f55",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "巨型史前蝎子化石之谜破解",
-      "summary": "科学家确认一种体长一米的史前蝎子是已知最大的蝎子，解开了持续150多年的化石谜团。该生物生活在4.15亿年前，比树木演化还早，化石证据显示它可能在水陆之间活动，其巨大体型挑战了关于史前生物巨型化原因的固有认知。",
+      "title": "史前巨型蝎子体长可达一米",
+      "summary": "科学家证实，一种体长一米的史前蝎子是已知最大的蝎子，解开了持续150多年的化石谜团。这种巨型生物生活在4.15亿年前，那时树木尚未演化出现。化石证据表明它可能在水陆之间活动，其巨大体型挑战了关于史前生物巨型化原因的长期假设。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
     },
     {
-      "id": "d177aaf9f4383fdaddf0a27d421a2d62135331ad6721ad41a2932e0598950962",
+      "id": "751a9a2c623a52f97e00f05c60f178741c863ac742960756daa51c0bf01e382b",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "特朗普称结束乌克兰战争需双方配合",
-      "summary": "特朗普回应欧洲领导人对普京的批评，称结束乌克兰战争“一个巴掌拍不响”，强调需要双方共同参与。",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+      "title": "特朗普称普京想要协议但泽连斯基不想",
+      "summary": "G20峰会闭幕，乌克兰问题主导讨论，AI监管进展甚微。特朗普称普京希望达成协议，但泽连斯基不愿。",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "7901415b1572bb68bdf87d5a37b1736b02d3f0da719e5697b8f3222e44528ab5",
+      "id": "5eede626cd2b9a30c33a6564228a0166f014e93700e49557b4314c99657ece23",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "蛋白质结构预测的局限",
-      "summary": "AlphaFold是AI对科学的最大贡献，但预测蛋白质形状不等于理解其折叠原因。文章探讨结构预测与机制理解之间的差距。",
-      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
+      "title": "柏拉图的国家之船",
+      "summary": "柏拉图认为国家是一艘由说服力而非航海术统治的船——听起来很熟悉吗？——Aeon视频出品",
+      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"
     },
     {
-      "id": "bae68b713c6d2b39739eca54d9e7e5f38e0ac7b673469fba68406373d815d82a",
+      "id": "9c9f9cfe45b71694215d7a0fdbb968cc1df90166a98508da75e25f3d81238ff9",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "每日漫画：12月15日星期二",
-      "summary": "一幅针对最新新闻和时事进行调侃的漫画。",
-      "url": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-15th-your-parents"
+      "title": "梁洁彩之死的复杂政治",
+      "summary": "一名中国移民遭黑人青少年殴打致死，在亚裔美国人中引发的反应与这个群体本身一样多元。",
+      "url": "https://www.newyorker.com/news/the-lede/the-messy-politics-of-liang-jiecais-killing"
     },
     {
-      "id": "9e10593572c267f35dd4072165e812b126d566b9163059f99cfd02467bf15db3",
+      "id": "7368f3e3be9959c53cd09acff9e02fbac94d0cd31afad5be299f28112b1840f9",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "机器人运动教学与AI克隆经济",
-      "summary": "本期通讯聚焦两大科技议题：MIT专家探讨AI已教会机器人思考，下一步需让其学会运动；同时关注AI克隆经济现象。",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+      "title": "AI@Work专题上线",
+      "summary": "《华尔街日报》推出AI@Work专题，回顾125年来对技术变革的报道传统，近年聚焦人工智能。该专题深入探讨AI技术的开发方式、构建者、运作机制及其影响，持续追踪AI如何改变世界。",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
     },
     {
-      "id": "19fb4ceffd9eda628bbaa9538b9c6c66a2e9ef4c78bb5f3edb0b9d052dd54d2b",
+      "id": "3db735e6f1174b6bf7fd7c4ac184d9fcf9e2e3a0b795764ef51e17a68366dc04",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Spotify扩展有声书服务，推出30小时附加包与无限畅听目录",
-      "summary": "Spotify推出30小时有声书附加包及无限畅听目录，并新增家庭和学生订阅方案，加大与Audible的竞争力度。",
-      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+      "title": "Vanta裁员16%，CEO称公司扩张后效率变慢",
+      "summary": "合规管理平台Vanta宣布裁员16%，CEO表示公司员工数量翻倍后未实现预期营收增长，组织变得迟缓，因此进行人员调整。",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
     }
   ]
 }
