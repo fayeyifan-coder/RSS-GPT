@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-16T11:45:12Z",
-  "reportDate": "2026-12-16",
+  "generatedAt": "2026-12-17T05:53:46Z",
+  "reportDate": "2026-12-17",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
       "id": "7bbd65824dcc76649497f342196a0c3bae1c831af79e22f85835356cfb364174",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "近完整恐龙形态类揭示恐龙特征早期演化",
-      "summary": "《自然·生态与演化》在线发表研究，展示Lewisuchus admixtus标本，保存的解剖结构厘清其作为恐龙总目姐妹群的系统发育位置，并揭示此前被认为仅见于恐龙的特征，同时重建了该物种的夜行性与奔跑适应。",
+      "title": "近乎完整的恐龙形态类化石揭示恐龙特征的早期演化",
+      "summary": "《自然·生态与演化》在线发表研究，展示Lewisuchus admixtus标本，保存的解剖结构厘清其作为恐龙总目姐妹群的位置，并显示此前被认为仅见于恐龙的特征，还可重建其夜行与奔跑适应。",
       "url": "https://www.nature.com/articles/s41559-026-03242-8"
     },
     {
-      "id": "803e9addcab6e6d15f6194ea8d5a49927a0076b08448260650df256ab4219f55",
+      "id": "39931d28742eaf53d325ca84f2af94acd6d67c28e19e9f80de3d31b6a04d0d17",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "史前巨型蝎子体长可达一米",
-      "summary": "科学家证实，一种体长一米的史前蝎子是已知最大的蝎子，解开了持续150多年的化石谜团。这种巨型生物生活在4.15亿年前，那时树木尚未演化出现。化石证据表明它可能在水陆之间活动，其巨大体型挑战了关于史前生物巨型化原因的长期假设。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+      "title": "冰河时代古人类竟掌握高超石器技术",
+      "summary": "中国中部出土的精密石器距今约14.6万年，表明古人类在严酷冰期已具备超乎预期的技术能力，挑战了关于早期人类创新的固有认知，并暗示恶劣环境或曾激发非凡的创造力爆发。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
     },
     {
-      "id": "751a9a2c623a52f97e00f05c60f178741c863ac742960756daa51c0bf01e382b",
+      "id": "1d62149ad2ce4da39f2476b25894ab93d9267c90701f3263534887ffdb032321",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "特朗普称普京想要协议但泽连斯基不想",
-      "summary": "G20峰会闭幕，乌克兰问题主导讨论，AI监管进展甚微。特朗普称普京希望达成协议，但泽连斯基不愿。",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      "title": "特朗普否决爱泼斯坦档案法案",
+      "summary": "特朗普在截止前数分钟否决要求公开爱泼斯坦相关档案的法案，该法案本将强制其政府公布更多与已故性犯罪者有关的文件。",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5eede626cd2b9a30c33a6564228a0166f014e93700e49557b4314c99657ece23",
       "category": "人文社会",
       "source": "Aeon Essays",
       "title": "柏拉图的国家之船",
-      "summary": "柏拉图认为国家是一艘由说服力而非航海术统治的船——听起来很熟悉吗？——Aeon视频出品",
+      "summary": "柏拉图认为国家是一艘由说服力而非航海术统治的船——听起来似曾相识？",
       "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"
     },
     {
-      "id": "9c9f9cfe45b71694215d7a0fdbb968cc1df90166a98508da75e25f3d81238ff9",
+      "id": "cde3d122f5bdeef1c33c325bbccc15ef58d5ead9d59314baf22a9883ce438f39",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "梁洁彩之死的复杂政治",
-      "summary": "一名中国移民遭黑人青少年殴打致死，在亚裔美国人中引发的反应与这个群体本身一样多元。",
-      "url": "https://www.newyorker.com/news/the-lede/the-messy-politics-of-liang-jiecais-killing"
+      "title": "梁杰才之死引发的思考",
+      "summary": "播客《政治现场》讨论梁杰才之死如何将种族、身份与公共安全方面的长期紧张关系浮出水面，并探讨就此展开有效而诚实的对话需要什么。",
+      "url": "https://www.newyorker.com/podcast/political-scene/grappling-with-the-killing-of-liang-jiecai"
     },
     {
-      "id": "7368f3e3be9959c53cd09acff9e02fbac94d0cd31afad5be299f28112b1840f9",
+      "id": "ea44013a5cdd9039471e4605ef783ae5147d346dcead2975da5233417e221318",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "AI@Work专题上线",
-      "summary": "《华尔街日报》推出AI@Work专题，回顾125年来对技术变革的报道传统，近年聚焦人工智能。该专题深入探讨AI技术的开发方式、构建者、运作机制及其影响，持续追踪AI如何改变世界。",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+      "title": "机器人接管互联网，AI职场新趋势",
+      "summary": "互联网流量创新高却愈发冷清，数据证实机器人已接管网络。同时介绍AI@Work新栏目，聚焦人工智能在职场中的应用与影响。",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
     },
     {
-      "id": "3db735e6f1174b6bf7fd7c4ac184d9fcf9e2e3a0b795764ef51e17a68366dc04",
+      "id": "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Vanta裁员16%，CEO称公司扩张后效率变慢",
-      "summary": "合规管理平台Vanta宣布裁员16%，CEO表示公司员工数量翻倍后未实现预期营收增长，组织变得迟缓，因此进行人员调整。",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+      "title": "Higgsfield围绕AI视频打造快速增长业务",
+      "summary": "Higgsfield联合创始人解释了推动这家AI视频初创公司快速增长的因素，以及公司如何力求保持对竞争对手的领先优势。",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
     }
   ]
 }
