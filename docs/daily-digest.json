@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-17T05:53:46Z",
-  "reportDate": "2026-12-17",
+  "generatedAt": "2026-12-18T05:25:17Z",
+  "reportDate": "2026-12-18",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
       "id": "7bbd65824dcc76649497f342196a0c3bae1c831af79e22f85835356cfb364174",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "近乎完整的恐龙形态类化石揭示恐龙特征的早期演化",
-      "summary": "《自然·生态与演化》在线发表研究，展示Lewisuchus admixtus标本，保存的解剖结构厘清其作为恐龙总目姐妹群的位置，并显示此前被认为仅见于恐龙的特征，还可重建其夜行与奔跑适应。",
+      "title": "近完整恐龙形态类揭示恐龙特征早期演化",
+      "summary": "《自然·生态与演化》在线发表研究，展示Lewisuchus admixtus标本，保存的解剖结构厘清其作为恐龙总目姐妹群的系统发育位置，并揭示此前被认为仅限恐龙的特征，还可重建该物种夜行与奔跑适应。",
       "url": "https://www.nature.com/articles/s41559-026-03242-8"
     },
     {
-      "id": "39931d28742eaf53d325ca84f2af94acd6d67c28e19e9f80de3d31b6a04d0d17",
+      "id": "af794cbfc82c1828dfe8ad418c31ea0d0662c8bbf0dc0419dd29e0dbe27aacf6",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "冰河时代古人类竟掌握高超石器技术",
-      "summary": "中国中部出土的精密石器距今约14.6万年，表明古人类在严酷冰期已具备超乎预期的技术能力，挑战了关于早期人类创新的固有认知，并暗示恶劣环境或曾激发非凡的创造力爆发。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+      "title": "远古“阴茎虫”揭示动物生命黎明时的基因秘密",
+      "summary": "远古海洋蠕虫基因组保存完好，助科学家追溯5.4亿年前动物演化。其DNA中的意外发现挑战了基因变化驱动演化创新的传统认知。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
     },
     {
-      "id": "1d62149ad2ce4da39f2476b25894ab93d9267c90701f3263534887ffdb032321",
+      "id": "fc4eec59049231af98b6d37be00d36b42ccdcbf8cbf4964e19b95fc36eb8bb45",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "特朗普否决爱泼斯坦档案法案",
-      "summary": "特朗普在截止前数分钟否决要求公开爱泼斯坦相关档案的法案，该法案本将强制其政府公布更多与已故性犯罪者有关的文件。",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+      "title": "美参议院推翻特朗普否决 爱泼斯坦档案法案成法",
+      "summary": "美国国会推翻特朗普否决，爱泼斯坦档案公开法案正式生效。特朗普称法案危及受害者隐私并让官员面临法律攻击，国会罕见驳回其否决。",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5eede626cd2b9a30c33a6564228a0166f014e93700e49557b4314c99657ece23",
+      "id": "fbda881f94766276ed358806211a9ca5eafdc13970368fd5eb222c004c0bd2f8",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "柏拉图的国家之船",
-      "summary": "柏拉图认为国家是一艘由说服力而非航海术统治的船——听起来似曾相识？",
-      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"
+      "title": "暗物质之谜：我们知道很多，却仍不知它是什么",
+      "summary": "科学家已知暗物质维系星系结构且对其性质了解颇多，但仍不清楚它究竟是什么。Aeon Video出品的短片探讨了这一宇宙谜题。",
+      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
     },
     {
-      "id": "cde3d122f5bdeef1c33c325bbccc15ef58d5ead9d59314baf22a9883ce438f39",
+      "id": "b37167a45c480053523d8870cc21b5899f10d3b7ed27bee339aac26218949ec2",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "梁杰才之死引发的思考",
-      "summary": "播客《政治现场》讨论梁杰才之死如何将种族、身份与公共安全方面的长期紧张关系浮出水面，并探讨就此展开有效而诚实的对话需要什么。",
-      "url": "https://www.newyorker.com/podcast/political-scene/grappling-with-the-killing-of-liang-jiecai"
+      "title": "共和党与特朗普的独立日？",
+      "summary": "一场历史性的爱泼斯坦案否决推翻表决显示，总统在国会山对共和党人的掌控力正迅速消退。",
+      "url": "https://www.newyorker.com/news/letter-from-trumps-washington/was-this-the-gops-independence-day-from-trump"
     },
     {
-      "id": "ea44013a5cdd9039471e4605ef783ae5147d346dcead2975da5233417e221318",
+      "id": "02d160b3780ca025d78cf7ad36c04f6b2009d6b54c5cd14336b7745ced200adf",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "机器人接管互联网，AI职场新趋势",
-      "summary": "互联网流量创新高却愈发冷清，数据证实机器人已接管网络。同时介绍AI@Work新栏目，聚焦人工智能在职场中的应用与影响。",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+      "title": "追求长寿者常是反派，这对夫妇想改写剧本",
+      "summary": "穆尔在《某种物质》中为重返青春付出惨烈代价，伏地魔等长寿追求者多为反派。如今一对夫妇试图颠覆这一叙事，探讨长寿追求者的道德形象。",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
     },
     {
-      "id": "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
+      "id": "7746de6878ba81a6a938a06eb840b603efde981fa820aa31aa1ba615321c772b",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "Higgsfield围绕AI视频打造快速增长业务",
-      "summary": "Higgsfield联合创始人解释了推动这家AI视频初创公司快速增长的因素，以及公司如何力求保持对竞争对手的领先优势。",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+      "title": "Thinking Machines实时AI模型开启有限预览",
+      "summary": "Thinking Machines在经历动荡一年后取得小幅但实质的进展，正式推出此前预告的实时AI模型，目前以有限预览形式开放。",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     }
   ]
 }
