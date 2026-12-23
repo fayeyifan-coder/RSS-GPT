@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-22T06:45:27Z",
-  "reportDate": "2026-12-22",
+  "generatedAt": "2026-12-23T06:02:12Z",
+  "reportDate": "2026-12-23",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "b6df23bf02721be7e84a34242f196ccf514da04ee38de21c3efcd2b00cee1956",
+      "id": "c6363d8d5d6df249a0285a469c359f9cd6e057488e132a37a8569d0e60ce4e8a",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "形态与生物分子数据对古人类学作出互补贡献",
-      "summary": "《自然·生态与演化》在线发表综述，探讨古基因组学与古蛋白质组学等生物分子数据及形态学数据在人类演化研究中的各自贡献，以及整合这两类数据所面临的挑战。",
-      "url": "https://www.nature.com/articles/s41559-026-03213-z"
+      "title": "保护生物多样性的可再生能源转型可行且可负担",
+      "summary": "研究绘制并核算了昆士兰州将风能、太阳能和输电项目布局于低生物多样性风险区域的未来可再生能源系统成本。战略性规避该州30%区域的生物多样性影响，可保护约91%的受威胁物种分布范围，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
+      "url": "https://www.nature.com/articles/s41559-026-03272-2"
     },
     {
-      "id": "e6b09a79cac3462a6d4fbf8a8e0886b2a6088cd170f897237c5eb09d7c87ca60",
+      "id": "2e89f005e6ec84e31cfa69a164dd1140649a90b5e489c8350a433d27c69add37",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "科学家发现蜜蜂缺失的营养，蜂群增长可达15倍",
-      "summary": "研究发现，补充花粉中缺失的营养成分可使蜜蜂蜂群培育的发育期幼虫数量增加至15倍。近期相关饲料的田间试验使冬季蜂群损失减少近一半，显示改善蜜蜂营养的巨大潜力。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+      "title": "斯坦福科学家发现可逆转衰老迹象的海鲜",
+      "summary": "海鞘中的天然化合物改善了老年小鼠的记忆、减轻了脑部炎症并刺激了年轻态毛发生长，表明缩醛磷脂可能有助于逆转与年龄相关的认知衰退并促进大脑再生。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
     },
     {
-      "id": "8ae9760aafa5f6005645a8672c146283ada5470009c2e41cd6b18fd2b7dde11e",
+      "id": "18b09a03e620990909351e7a92124942a0ffde72cc0c487b309a9515ab7b40dd",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "美通过AI芯片出口限制法案",
-      "summary": "美国国会通过AI芯片出口限制法案，此前英伟达曝出相关丑闻。中国和欧盟委员会批评该法案，中国商务部警告称，若美方执意推进，中方将采取反制措施。",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "title": "特朗普确认将白宫附近历史建筑售予其图书馆基金会",
+      "summary": "特朗普确认以2500万美元将白宫附近红十字会总部大楼售予其图书馆基金会，批评者称售价远低于实际价值，政府称依法行事。",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e87ba1c8aed1a082b2170742a994074340e8b7371a101dc9ede1da842eccb430",
+      "id": "db0d65163de516cb30ae884de467bff39bde1af13d69c85c949a3d0f678b82bb",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "罗兴亚难民助失散家庭团聚",
-      "summary": "一位罗兴亚难民在逃离缅甸暴力的混乱中，帮助失散的儿童与父母重新团聚。Aeon Video出品的短片记录了这段感人故事。",
-      "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp"
+      "title": "全脑建模：绘制动态心智地图",
+      "summary": "全脑建模有望绘制出使情感与思维成为可能的高效湍流模式图谱——莫滕·L·克林格尔巴赫与古斯塔沃·德科撰文，发表于Aeon。",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
     },
     {
-      "id": "cf57090f64cf71e679e7283d60edcdb7e68fec362877ca04b4558d67750fe382",
+      "id": "37a5cd464988c3a1c5049f85678badebab3c63a277e478a57f26142c3d25baba",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "童年至今想见真正UFO却未果",
-      "summary": "作者自幼渴望目睹真正的UFO，自认并非嘲笑者或怀疑论者，却始终未能如愿，由此发出疑问：为什么我还没见过？",
-      "url": "https://www.newyorker.com/magazine/2026/12/28/visiting-hours"
+      "title": "贾斯汀·汀布莱克难掩争议话题",
+      "summary": "汀布莱克感叹种种失误掩盖了他的艺术成就，其Apple TV新纪录片系列对此并无太多纠正。",
+      "url": "https://www.newyorker.com/culture/on-television/justin-timberlake-cant-stop-talking-about-his-controversies"
     },
     {
-      "id": "9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb",
+      "id": "0694f395fcb90d8fd65482402227f3eba509459f1feb5c192d8ec97e22d8d180",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "生物学家预感AI变革将至",
-      "summary": "Anthropic发布250余项AI生成科学猜想，涵盖鲨鱼基因到自身免疫病，通过Claude分析基因组数据提出未证实假设，引发生物学界对AI变革的思考。",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      "title": "2026年最糟糕的六项技术盘点",
+      "summary": "MIT科技评论发布2026年度最差技术榜单，盘点年度技术失误与隐患，同时探讨生物学领域面临的人工智能反思。",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
     },
     {
-      "id": "d6a857fefe9d04c76ddcd1bcb49d0204bbffcbeeb417ae434521f75913b6a0a5",
+      "id": "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "微软CEO抨击AI实验室制造网络安全危机再从中获利",
-      "summary": "纳德拉发文批评AI实验室不仅制造了网络安全危机，还从自己酿成的危机中牟利。",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      "title": "Friend AI吊坠新增跑腿功能，月费高达999美元",
+      "summary": "Friend的AI伴侣新增网页浏览与购物功能，这家初创公司正转向高端订阅模式，月费高达999美元。",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     }
   ]
 }
