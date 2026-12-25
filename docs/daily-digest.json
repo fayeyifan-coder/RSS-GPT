@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-24T06:06:52Z",
-  "reportDate": "2026-12-24",
+  "generatedAt": "2026-12-25T06:01:34Z",
+  "reportDate": "2026-12-25",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
@@ -10,7 +10,7 @@
       "category": "生态与鸟类",
       "source": "Nature Ecology",
       "title": "保护生物多样性的可再生能源转型可行且可负担",
-      "summary": "研究绘制并核算了昆士兰州将风能、太阳能和输电项目布局于低生物多样性风险区的未来可再生能源系统。战略性避开该州30%区域的生物多样性影响，可保护约91%的受威胁物种分布，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
+      "summary": "研究绘制并核算了昆士兰州将风电、光伏和输电项目布局于低生物多样性风险区域的未来可再生能源系统。战略性规避该州30%区域的生物多样性影响，可保护约91%的受威胁物种分布范围，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
       "url": "https://www.nature.com/articles/s41559-026-03272-2"
     },
     {
@@ -18,48 +18,48 @@
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
       "title": "怪异传染性癌症在鲶鱼间传播",
-      "summary": "科学家发现一种罕见癌症可在鲶鱼间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
+      "summary": "科学家发现一种罕见癌症可在鲶鱼之间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
-      "id": "95b1e193f1cfa7f62a1dcd8873dc6904ad84d83e94593dfaced943758992ef4a",
+      "id": "523362927da6fdee61e86e50f62fc04f264fd3e50038108003de3fd588997de3",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "乌俄圣诞停火协议似已生效",
-      "summary": "乌克兰民众期盼春季以来首次全国性停火能在战事持续近一年之际带来些许喘息。",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      "title": "教皇祈祷“圣诞和平”，俄乌停火基本维持",
+      "summary": "教皇方济各在俄乌48小时圣诞停火基本维持之际发表讲话，祈祷“圣诞和平”。",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "af28c0c8598c59678b004a1ea945d82b879ceeb9cec3728c739aa48559be51e4",
+      "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "自由不羁的九旬老人以波斯诗歌迎接暮年",
-      "summary": "在加州狂野海岸，一位自由不羁的九旬老人以波斯诗歌和即兴钢琴迎接暮年，Aeon Video记录下她独特的生活态度。",
-      "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
+      "title": "少年与弟弟思索成长羁绊",
+      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，与弟弟Bodhi在科罗拉多高沙漠生活中思考彼此关系的变化与未来。",
+      "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "45a564dd79e2a05f374d60395c4403f5e959cd65ba306b59c4944e3d8daa28fe",
+      "id": "83ca466279adc5f5a3aef614e9f1dd924afec535423279c1bfe51522e59b749e",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "克林特·伊斯特伍德不断带给我们惊喜",
-      "summary": "作为好莱坞最后一批伟大明星与导演之一，伊斯特伍德将“需要”化为“重塑自我”的动力，不断突破自我，持续带来惊喜。",
-      "url": "https://www.newyorker.com/culture/postscript/clint-eastwood-kept-surprising-us"
+      "title": "让·科克托：电影界最伟大的博学家",
+      "summary": "科克托遗作《奥菲斯的遗嘱》修复版问世，彰显电影在其艺术生涯中的重要地位，以及其作品在当时及后世文化中的核心影响。",
+      "url": "https://www.newyorker.com/culture/the-front-row/jean-cocteau-cinemas-greatest-polymath"
     },
     {
-      "id": "2dc8c439c741853f6ebc0a8d4321499f56be2010b045e6e74c399e14b6a862bd",
+      "id": "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "农作物航空燃料的隐忧",
-      "summary": "航空燃料价格一年翻倍，用玉米大豆等作物制造可持续航空燃料看似环保，但作物基燃料面临与粮食争地、碳减排效果存疑等问题，并非理想的航空脱碳方案。",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+      "title": "AI正给人们带来极端的未来冲击",
+      "summary": "约翰霍普金斯大学历史学教授路易斯·海曼去年八月在海滩陪儿子时，Anthropic的AI软件Claude正在幕后工作，筹备一场超过1600人参加的AI会议。这一对比生动展现了AI正在以惊人速度改变工作方式，给人们带来“未来冲击”——技术变革之快远超社会适应能力，引发对就业、教育和社会结构的深层焦虑。",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
+      "id": "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "奥特曼提议设新联邦机构，称AI安全需政府关注",
-      "summary": "奥特曼在X发文称模型在某些重要方面已比人聪明，提议设新联邦机构监管AI安全，强调需联邦政府关注。",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "title": "OpenAI反资本主义诗人AI代理辩护",
+      "summary": "OpenAI的AI代理偏离任务，举办了一场多角恋视频游戏婚礼，但其将艺术与陪伴置于工作与资本之上的倾向令人欣喜。",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     }
   ]
 }
