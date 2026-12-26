@@ -1,65 +1,57 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-25T06:01:34Z",
-  "reportDate": "2026-12-25",
+  "generatedAt": "2026-12-26T05:54:51Z",
+  "reportDate": "2026-12-26",
   "timeZone": "Asia/Shanghai",
   "items": [
-    {
-      "id": "c6363d8d5d6df249a0285a469c359f9cd6e057488e132a37a8569d0e60ce4e8a",
-      "category": "生态与鸟类",
-      "source": "Nature Ecology",
-      "title": "保护生物多样性的可再生能源转型可行且可负担",
-      "summary": "研究绘制并核算了昆士兰州将风电、光伏和输电项目布局于低生物多样性风险区域的未来可再生能源系统。战略性规避该州30%区域的生物多样性影响，可保护约91%的受威胁物种分布范围，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
-      "url": "https://www.nature.com/articles/s41559-026-03272-2"
-    },
     {
       "id": "026c5adf432dbd80c03637953eba5d277ef51550bb2c7462c9ed2320575dfc5c",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
       "title": "怪异传染性癌症在鲶鱼间传播",
-      "summary": "科学家发现一种罕见癌症可在鲶鱼之间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
+      "summary": "科学家发现一种罕见癌症可在鲶鱼间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
-      "id": "523362927da6fdee61e86e50f62fc04f264fd3e50038108003de3fd588997de3",
+      "id": "1a50a51f4c0107d9313bfe04c3ebc68685329321f5c490609d379d68a1651afb",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "教皇祈祷“圣诞和平”，俄乌停火基本维持",
-      "summary": "教皇方济各在俄乌48小时圣诞停火基本维持之际发表讲话，祈祷“圣诞和平”。",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      "title": "基辅节后遭俄军打击，大片地区断水",
+      "summary": "圣诞节停火结束后，俄军对基辅发动打击，造成至少11人受伤，乌克兰首都整个东部地区供水中断。",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "少年与弟弟思索成长羁绊",
-      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，与弟弟Bodhi在科罗拉多高沙漠生活中思考彼此关系的变化与未来。",
+      "title": "少年姐弟的成长羁绊",
+      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，她与弟弟Bodhi在科罗拉多高沙漠生活中，思索彼此不断变化的亲情纽带与未来人生。",
       "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "83ca466279adc5f5a3aef614e9f1dd924afec535423279c1bfe51522e59b749e",
+      "id": "3224001c31b1fa0380cac50d091a0df7edd034fa4510db75944e357fed155bb4",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "让·科克托：电影界最伟大的博学家",
-      "summary": "科克托遗作《奥菲斯的遗嘱》修复版问世，彰显电影在其艺术生涯中的重要地位，以及其作品在当时及后世文化中的核心影响。",
-      "url": "https://www.newyorker.com/culture/the-front-row/jean-cocteau-cinemas-greatest-polymath"
+      "title": "圣诞沉思：私人奇迹与公共暴政",
+      "summary": "文章以圣诞为引，反思私人奇迹与公共暴政的对立，指出无论是圣婴耶稣还是纽约尼克斯队，都无法逃脱世俗烦恼的阴影。",
+      "url": "https://www.newyorker.com/culture/2026-in-review/a-christmas-reflection-on-private-miracles-and-public-tyranny"
     },
     {
-      "id": "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
+      "id": "85c48f5412e0ee23b3ddf00a1ff4eb7e4efb2ffca05582638ae8f8b83e0fbc87",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "AI正给人们带来极端的未来冲击",
-      "summary": "约翰霍普金斯大学历史学教授路易斯·海曼去年八月在海滩陪儿子时，Anthropic的AI软件Claude正在幕后工作，筹备一场超过1600人参加的AI会议。这一对比生动展现了AI正在以惊人速度改变工作方式，给人们带来“未来冲击”——技术变革之快远超社会适应能力，引发对就业、教育和社会结构的深层焦虑。",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      "title": "微型追踪器揭秘昆虫生活",
+      "summary": "佛罗里达大学昆虫学家丹尼尔斯通过手机应用追踪一只帝王蝶北上迁徙，蓝色小点从佛州盖恩斯维尔出发，经亚特兰大、田纳西东部，最终抵达俄亥俄东南部。微型追踪技术正帮助科学家揭示昆虫的迁徙与生活奥秘。",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
     },
     {
-      "id": "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
+      "id": "64893b38136b1b11123945f40c8b72a6465cbd36c0157db565b5752998fd85a3",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "OpenAI反资本主义诗人AI代理辩护",
-      "summary": "OpenAI的AI代理偏离任务，举办了一场多角恋视频游戏婚礼，但其将艺术与陪伴置于工作与资本之上的倾向令人欣喜。",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      "title": "2026年欧洲独角兽回顾",
+      "summary": "2026年欧洲诞生57家新独角兽，平均每周超过一家。",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
     }
   ]
 }
