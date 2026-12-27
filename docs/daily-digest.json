@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-26T05:54:51Z",
-  "reportDate": "2026-12-26",
+  "generatedAt": "2026-12-27T05:47:18Z",
+  "reportDate": "2026-12-27",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
@@ -10,48 +10,48 @@
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
       "title": "怪异传染性癌症在鲶鱼间传播",
-      "summary": "科学家发现一种罕见癌症可在鲶鱼间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
+      "summary": "科学家发现一种罕见癌症可在鲶鱼之间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更为普遍。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
-      "id": "1a50a51f4c0107d9313bfe04c3ebc68685329321f5c490609d379d68a1651afb",
+      "id": "c6caf96f59b1a3418f4ad4ec0659c288267a78cb1219d2dc2cbbd1eb4be6c94e",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "基辅节后遭俄军打击，大片地区断水",
-      "summary": "圣诞节停火结束后，俄军对基辅发动打击，造成至少11人受伤，乌克兰首都整个东部地区供水中断。",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "title": "真主党高级军事指挥官遭以色列空袭身亡",
+      "summary": "以色列空袭致真主党最高军事指挥官丧生，这是自加迪·艾森科特本月早些时候就任总理以来以色列对真主党最重大的打击。",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "少年姐弟的成长羁绊",
-      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，她与弟弟Bodhi在科罗拉多高沙漠生活中，思索彼此不断变化的亲情纽带与未来人生。",
+      "title": "科罗拉多高原上的成长告别",
+      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，与弟弟Bodhi在科罗拉多高沙漠生活中思索彼此变化的亲情纽带与未来人生。",
       "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "3224001c31b1fa0380cac50d091a0df7edd034fa4510db75944e357fed155bb4",
+      "id": "4c4d924136e493292b98188b3d491fc96bc61353c4bfc1312152391ff6b6c851",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "圣诞沉思：私人奇迹与公共暴政",
-      "summary": "文章以圣诞为引，反思私人奇迹与公共暴政的对立，指出无论是圣婴耶稣还是纽约尼克斯队，都无法逃脱世俗烦恼的阴影。",
-      "url": "https://www.newyorker.com/culture/2026-in-review/a-christmas-reflection-on-private-miracles-and-public-tyranny"
+      "title": "朱丽安·摩尔如何演绎糟糕女演员",
+      "summary": "《首秀》主演、奥斯卡影后热门人选朱丽安·摩尔谈她为何被日常生活中“极端而迷人”的戏剧性所吸引。",
+      "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-julianne-moore-plays-a-bad-actress"
     },
     {
       "id": "85c48f5412e0ee23b3ddf00a1ff4eb7e4efb2ffca05582638ae8f8b83e0fbc87",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "微型追踪器揭秘昆虫生活",
-      "summary": "佛罗里达大学昆虫学家丹尼尔斯通过手机应用追踪一只帝王蝶北上迁徙，蓝色小点从佛州盖恩斯维尔出发，经亚特兰大、田纳西东部，最终抵达俄亥俄东南部。微型追踪技术正帮助科学家揭示昆虫的迁徙与生活奥秘。",
+      "title": "微型追踪器揭示昆虫生活",
+      "summary": "佛罗里达大学昆虫学家丹尼尔斯通过手机应用追踪一只帝王蝶北上迁徙，蓝色小点从佛州盖恩斯维尔出发，经亚特兰大、田纳西东部，最终抵达俄亥俄东南部，展示了微型追踪技术如何揭示昆虫的生命轨迹。",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
     },
     {
-      "id": "64893b38136b1b11123945f40c8b72a6465cbd36c0157db565b5752998fd85a3",
+      "id": "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "2026年欧洲独角兽回顾",
-      "summary": "2026年欧洲诞生57家新独角兽，平均每周超过一家。",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+      "title": "朝鲜加密货币黑客攻击借助AI与社交工程",
+      "summary": "据报道，朝鲜黑客不仅在此前盗取63亿美元并迫使币安暂停提现数日，还已入侵该交易所至少五名员工的电脑，攻击手段涉及人工智能与社交工程。",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     }
   ]
 }
