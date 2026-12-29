@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-28T06:37:36Z",
-  "reportDate": "2026-12-28",
+  "generatedAt": "2026-12-29T07:09:27Z",
+  "reportDate": "2026-12-29",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
       "id": "026c5adf432dbd80c03637953eba5d277ef51550bb2c7462c9ed2320575dfc5c",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "鲶鱼间传播罕见传染性癌症",
-      "summary": "科学家发现一种罕见癌症可在鲶鱼间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
+      "title": "鲶鱼间传播的奇特传染性癌症",
+      "summary": "科学家发现一种罕见癌症可在鲶鱼之间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
-      "id": "6263e927d1d273a53b76326fe2d0bb854482a8e88e1fe4dc6a3bd2450e01b7fd",
+      "id": "a247bfb63603bdb325225d924737edb44167955204ef5c0ca32c8897fee221ea",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "特朗普称不会签署严格限制AI芯片出口的法案",
-      "summary": "特朗普表示该法案将损害美中关系，但他仍将允许法案在不经其签署的情况下推进。",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      "title": "民主党施压战争权力法案回应特朗普对古巴打击",
+      "summary": "民主党高层对特朗普政府打击古巴的理由表示不满，威胁削减军事资金，推动战争权力决议以限制总统动武权限。",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "《Gatorville》短片：姐弟成长中的羁绊与远方",
-      "summary": "随着Lily步入青春期，她与弟弟Bodhi思索着彼此变化的感情，以及科罗拉多高沙漠之外的生活。这部Aeon Video短片以细腻视角呈现姐弟情谊与成长。",
+      "title": "科罗拉多高原上的姐弟成长记",
+      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，与弟弟Bodhi在科罗拉多高原荒漠生活中重新审视彼此关系的变化与成长。",
       "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "42b486306f019af4fb0ceff239a4d19258cf188ea657e5279977da4344eabf55",
+      "id": "4858101d3c055a2fe8179086ced2dd538f068f5ba240ed003a324d0975ab6225",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "HBO《哈利·波特》重启剧集为谁而拍？",
-      "summary": "备受期待的《哈利·波特与魔法石》电视剧改编版，让怀旧者和儿童 alike 都面临一个令人不安的困境。",
-      "url": "https://www.newyorker.com/culture/on-television/who-is-hbos-harry-potter-reboot-for"
+      "title": "特朗普攻击古巴后的次日",
+      "summary": "美政府宣称寻求“政权更迭”，但现实远为混乱复杂。",
+      "url": "https://www.newyorker.com/news/the-lede/the-day-after-trumps-attack-in-cuba"
     },
     {
-      "id": "85c48f5412e0ee23b3ddf00a1ff4eb7e4efb2ffca05582638ae8f8b83e0fbc87",
+      "id": "ee44b62c8b76728e7424e33debf5aee9cf22583b98bcc24b22a127c30b2695cc",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "微型追踪器揭示昆虫生活奥秘",
-      "summary": "佛罗里达大学昆虫学家丹尼尔斯通过手机应用追踪一只帝王蝶北上迁徙，蓝色光点从佛州盖恩斯维尔一路延伸至亚特兰大、田纳西东部，最终抵达俄亥俄东南部，展现了微型追踪技术揭示昆虫生命历程的能力。",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      "title": "隐形紫外光或可净化室内空气",
+      "summary": "研究显示，特定波段的隐形紫外光能杀灭空气中附着于呼吸道微粒的流感病毒，有望成为空气过滤和通风之外的又一道室内防疫屏障。",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
     },
     {
-      "id": "30bce7bad3c21c42ea7ddfe1de275ccb60c7ad5f6975a87ab9c9876a31493b50",
+      "id": "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "特朗普警告共和党芯片出口法案将致台海冲突",
-      "summary": "特朗普警告国会共和党人，新芯片出口管制法案可能导致台海冲突“不可避免”，甚至引发第三次世界大战。",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      "title": "AI给2027年劳动者的“礼物”：更多待修补的安全漏洞",
+      "summary": "AI尚未引发就业末日，但正挤压初级程序员空间，同时创造建筑类岗位，并可能增加网络安全防护人员需求。",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
     }
   ]
 }
