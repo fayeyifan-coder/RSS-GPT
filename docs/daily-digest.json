@@ -1,57 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-29T07:09:27Z",
-  "reportDate": "2026-12-29",
+  "generatedAt": "2026-12-30T06:30:42Z",
+  "reportDate": "2026-12-30",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "026c5adf432dbd80c03637953eba5d277ef51550bb2c7462c9ed2320575dfc5c",
+      "id": "c6363d8d5d6df249a0285a469c359f9cd6e057488e132a37a8569d0e60ce4e8a",
       "category": "生态与鸟类",
-      "source": "Science Daily Ecology",
-      "title": "鲶鱼间传播的奇特传染性癌症",
-      "summary": "科学家发现一种罕见癌症可在鲶鱼之间直接传播，活体肿瘤细胞行为类似传染性寄生虫。该病或已存在数百年，表明传染性癌症在自然界中可能比此前认为的更普遍。",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+      "source": "Nature Ecology",
+      "title": "保护生物多样性的可再生能源转型可行且可负担",
+      "summary": "研究绘制并核算了昆士兰州将风能、太阳能和输电项目布局于低生物多样性风险区域的未来可再生能源系统。战略性避开该州30%区域的生物多样性影响，可保护约91%的受威胁物种分布，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
+      "url": "https://www.nature.com/articles/s41559-026-03272-2"
     },
     {
-      "id": "a247bfb63603bdb325225d924737edb44167955204ef5c0ca32c8897fee221ea",
+      "id": "fa898cfc1d1f641022cb61fd45300103b2555b6c31cdb5c2cb0885db34fe816b",
+      "category": "生态与鸟类",
+      "source": "Science Daily Ecology",
+      "title": "《最后生还者》灵感来源真菌曝新秘密",
+      "summary": "科学家发现，启发《最后生还者》的僵尸真菌能让死蚂蚁附着植物至少10个月，形成诡异“墓地”，可能使真菌疫情看似比实际更广泛。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e9c43cb90d5783f25de6618535654c1f94464348e2aaf",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "民主党施压战争权力法案回应特朗普对古巴打击",
-      "summary": "民主党高层对特朗普政府打击古巴的理由表示不满，威胁削减军事资金，推动战争权力决议以限制总统动武权限。",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      "title": "特朗普暗示伊朗或向古巴提供武器",
+      "summary": "特朗普试图为周一对古巴的打击辩护，联合国秘书长称此举违反国际法。特朗普暗示伊朗可能向古巴供应了武器，此前美国在联合国遭到批评。",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "科罗拉多高原上的姐弟成长记",
-      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，与弟弟Bodhi在科罗拉多高原荒漠生活中重新审视彼此关系的变化与成长。",
+      "title": "莉莉步入青春期",
+      "summary": "短片《Gatorville》讲述莉莉步入青春期后，她与弟弟博迪思索彼此不断变化的亲情纽带，以及科罗拉多高沙漠之外的生活。由Aeon Video出品。",
       "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "4858101d3c055a2fe8179086ced2dd538f068f5ba240ed003a324d0975ab6225",
+      "id": "41c79ae40b04243f5e985e1450182af691573c32cfd009e8e576f8d849e06c81",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "特朗普攻击古巴后的次日",
-      "summary": "美政府宣称寻求“政权更迭”，但现实远为混乱复杂。",
-      "url": "https://www.newyorker.com/news/the-lede/the-day-after-trumps-attack-in-cuba"
+      "title": "特朗普攻击古巴的无法无天",
+      "summary": "特朗普及其副手鲁比奥和赫格塞斯正推行新的“昭昭天命”，但这一扩张主义议程注定失败。",
+      "url": "https://www.newyorker.com/news/global-notes/the-lawlessness-of-trumps-attack-on-cuba"
     },
     {
-      "id": "ee44b62c8b76728e7424e33debf5aee9cf22583b98bcc24b22a127c30b2695cc",
+      "id": "db2e38410652bdab2a303e5d287f701556c3f7deaafec84636cda1cdf0ff837d",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "隐形紫外光或可净化室内空气",
-      "summary": "研究显示，特定波段的隐形紫外光能杀灭空气中附着于呼吸道微粒的流感病毒，有望成为空气过滤和通风之外的又一道室内防疫屏障。",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      "title": "火星采样未发现生命迹象",
+      "summary": "50年前海盗1号在火星取样未发现生命，如今科学家正重新审视何为生命迹象，并探索如何确认地外生命的存在。",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
     },
     {
-      "id": "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
+      "id": "6786eb116754e9ca52901609f5672f87dfbe63d6770e639190483f13396e23b0",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "AI给2027年劳动者的“礼物”：更多待修补的安全漏洞",
-      "summary": "AI尚未引发就业末日，但正挤压初级程序员空间，同时创造建筑类岗位，并可能增加网络安全防护人员需求。",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      "title": "Meta私下对AI前景看法不同",
+      "summary": "Meta首席AI官Alexandr Wang私下对AI的描述与公开乐观叙事不同，暗示公司内部对AI现状有更谨慎看法。",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     }
   ]
 }
