@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2026-12-31T06:24:04Z",
-  "reportDate": "2026-12-31",
+  "generatedAt": "2027-01-01T06:57:01Z",
+  "reportDate": "2027-01-01",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
@@ -10,56 +10,56 @@
       "category": "生态与鸟类",
       "source": "Nature Ecology",
       "title": "保护生物多样性的可再生能源转型可行且可负担",
-      "summary": "研究绘制并核算了昆士兰州将风能、太阳能和输电项目布局于低生物多样性风险区域的未来可再生能源系统成本。战略性避开该州30%区域的生物多样性影响，可保护约91%的受威胁物种分布范围，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
+      "summary": "研究绘制并核算了昆士兰州将风能、太阳能和输电项目布局于低生物多样性风险区域的未来可再生能源系统。战略性避开该州30%的生物多样性敏感区域，可保护约91%的受威胁物种分布范围，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
       "url": "https://www.nature.com/articles/s41559-026-03272-2"
     },
     {
       "id": "7331437dcb60c8338d3f6ef15038b14d1f10d535e2681a404338f6f9f36b0d5f",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "火星生命或藏于地表下几毫米处",
-      "summary": "火星生命可能藏身地表下几毫米处，从空气中汲取水分，并在近整个火星年中保持休眠。科学家概述了五种非凡的生存策略，可指导寻找火星活体微生物。",
+      "title": "火星生命或藏于地表数毫米之下",
+      "summary": "火星生命可能藏于地表仅数毫米深处，从空气中汲取水分，并在火星年绝大部分时间保持休眠。科学家总结了五种非凡的生存策略，可指导寻找火星活体微生物。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
     },
     {
-      "id": "d67f178c42aef0d961f6fedc02cbed04403c91436dc5c0aa8375a3c50856812b",
+      "id": "174385392d9621a8f14d00605a75986d7a9e8052bf19133f2ce0fcad17d13e9e",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "特朗普签署法案禁止中国汽车进入美国市场",
-      "summary": "特朗普签署立法禁止中国汽车进入美国市场，此举是华盛顿数十年来在汽车行业最大的动作之一，源于对国家安全和就业的担忧。",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      "title": "克什米尔雪崩掩埋村庄致至少60人死亡",
+      "summary": "克什米尔一村庄遭雪崩掩埋，至少60人遇难。一名部长表示，由于极端天气条件，遗体搜寻工作“十分困难”。",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "加托维尔",
-      "summary": "少女莉莉步入青春期，与弟弟博迪思索彼此变化的亲情及科罗拉多高荒漠之外的生活。",
+      "title": "少年姐弟的成长羁绊",
+      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，她与弟弟Bodhi在科罗拉多高原荒漠生活中，思索彼此不断变化的亲情纽带与未来人生。",
       "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "53f6bc34c8aa4a136eb2faa232cf34bb6d650317305d7b0b124afe1779d62cf8",
+      "id": "260546a75fe669b18cb014dbf412091034ab2e89f850c1290b08350b167fc9ba",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "特朗普倒计时更近午夜",
-      "summary": "特朗普既未被遗忘也尚未离去，但2026年岁末最好的消息是，他正朝那个方向走去。",
-      "url": "https://www.newyorker.com/culture/2026-in-review/the-trump-countdown-clock-is-that-much-closer-to-midnight"
+      "title": "每日漫画：12月31日星期四",
+      "summary": "一幅以最新新闻和时事为素材的讽刺漫画。",
+      "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-31st-cabin-contagion"
     },
     {
-      "id": "9d115d4bddf3915466e28225e69eab134de60eb2f34d5205ef5a1161b35ccc88",
+      "id": "3be0fbc4d3827562f73ee2e167a9a73cf971fd649d0315256c13c4bd2f422d17",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "未来职业：神经植入训练师",
-      "summary": "2023年夏，Nicholas Card开始为ALS患者Casey Harrell进行84次训练。医生此前在其语言运动皮层植入四个微电极阵列，记录大脑发出的指令，帮助恢复交流能力。",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+      "title": "哥本哈根引领清洁航运之路",
+      "summary": "丹麦位列气候变化绩效指数前五，但国际航运占其排放57%。哥本哈根正通过电动渡轮等举措推动航运脱碳，探索清洁航运路径。",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
     },
     {
-      "id": "d67d72da1e035c40b8f6bac533c96df60c850a8a7575f98ebc37c2de762ece56",
+      "id": "3f56bb3a047586031732dfb1a7c30e1222030ce93f391dedc169159e85611948",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "预测市场Kalshi被质疑对普通玩家不公",
-      "summary": "《华尔街日报》调查显示，尽管Kalshi声称人人公平参与，但部分玩家拥有巨大优势，引发对该平台是否对小散户不利的质疑。",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+      "title": "美政府2027年前增持AI初创企业股份",
+      "summary": "FAA已付费使用该AI初创企业协助梳理空中交通，如今还有望持有其最多10%的股份。",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
     }
   ]
 }
