@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
   "sourceApp": "RSS-GPT",
-  "generatedAt": "2027-01-01T06:57:01Z",
-  "reportDate": "2027-01-01",
+  "generatedAt": "2027-01-02T06:19:10Z",
+  "reportDate": "2027-01-02",
   "timeZone": "Asia/Shanghai",
   "items": [
     {
-      "id": "c6363d8d5d6df249a0285a469c359f9cd6e057488e132a37a8569d0e60ce4e8a",
+      "id": "552a545bb08ced5060306d7282944c13411e06fd7b2e3dee4367eaf95d744746",
       "category": "生态与鸟类",
       "source": "Nature Ecology",
-      "title": "保护生物多样性的可再生能源转型可行且可负担",
-      "summary": "研究绘制并核算了昆士兰州将风能、太阳能和输电项目布局于低生物多样性风险区域的未来可再生能源系统。战略性避开该州30%的生物多样性敏感区域，可保护约91%的受威胁物种分布范围，实现国家清洁能源目标，且到2050年仅使居民电费小幅上涨。",
-      "url": "https://www.nature.com/articles/s41559-026-03272-2"
+      "title": "长期干旱实验间接效应抵消旱地生态系统气候变化直接影响",
+      "summary": "一项为期18年的荒漠草原降水增减模拟实验发现，干旱对生产力的影响在中长期呈现相反效应，表明该生态系统已转变为另一种稳定状态。",
+      "url": "https://www.nature.com/articles/s41559-026-03276-y"
     },
     {
       "id": "7331437dcb60c8338d3f6ef15038b14d1f10d535e2681a404338f6f9f36b0d5f",
       "category": "生态与鸟类",
       "source": "Science Daily Ecology",
-      "title": "火星生命或藏于地表数毫米之下",
-      "summary": "火星生命可能藏于地表仅数毫米深处，从空气中汲取水分，并在火星年绝大部分时间保持休眠。科学家总结了五种非凡的生存策略，可指导寻找火星活体微生物。",
+      "title": "火星生命或藏于地表下数毫米处",
+      "summary": "火星生命可能藏身于地表下仅数毫米处，从空气中汲取水分，并在火星年几乎全部时间里保持休眠。科学家概述了五种非凡的生存策略，可帮助指导寻找火星活体微生物。",
       "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
     },
     {
-      "id": "174385392d9621a8f14d00605a75986d7a9e8052bf19133f2ce0fcad17d13e9e",
+      "id": "6dd555cc3a30172dc721b5944545cbbd5e76f5a1e54443e8ecd4079a17311885",
       "category": "国际新闻",
       "source": "BBC News World",
-      "title": "克什米尔雪崩掩埋村庄致至少60人死亡",
-      "summary": "克什米尔一村庄遭雪崩掩埋，至少60人遇难。一名部长表示，由于极端天气条件，遗体搜寻工作“十分困难”。",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      "title": "克什米尔村民称连续数日自行挖掘雪崩幸存者",
+      "summary": "克什米尔村民向BBC表示，由于移动网络中断、道路受阻，当地民众只能自行搜寻雪崩幸存者，连续挖掘数日。",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2eafec9360e6569f308c8bcf0b49c5cd064fb37e2bd13df652c927b7aab2f864",
       "category": "人文社会",
       "source": "Aeon Essays",
-      "title": "少年姐弟的成长羁绊",
-      "summary": "短片《Gatorville》讲述少女Lily步入青春期后，她与弟弟Bodhi在科罗拉多高原荒漠生活中，思索彼此不断变化的亲情纽带与未来人生。",
+      "title": "加托维尔",
+      "summary": "莉莉步入青春期，她与弟弟博迪思索着彼此变化的亲情纽带，以及科罗拉多高沙漠之外的生活。",
       "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
     },
     {
-      "id": "260546a75fe669b18cb014dbf412091034ab2e89f850c1290b08350b167fc9ba",
+      "id": "76113426e1d79d0a504ca96a4b6fbec2714f501ee8918dc9ad409d4cbe9b9c5d",
       "category": "人文社会",
       "source": "The New Yorker",
-      "title": "每日漫画：12月31日星期四",
-      "summary": "一幅以最新新闻和时事为素材的讽刺漫画。",
-      "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-31st-cabin-contagion"
+      "title": "每日漫画：1月1日星期五",
+      "summary": "一幅借最新新闻与事件发挥的漫画。",
+      "url": "https://www.newyorker.com/cartoons/daily-cartoon/friday-january-1st-frostbite-fashion"
     },
     {
-      "id": "3be0fbc4d3827562f73ee2e167a9a73cf971fd649d0315256c13c4bd2f422d17",
+      "id": "a3112adc697f3dc71e542b8724f1d9db27b95c90afa396905ed814495dee993a",
       "category": "AI 与科技",
       "source": "MIT Tech Review",
-      "title": "哥本哈根引领清洁航运之路",
-      "summary": "丹麦位列气候变化绩效指数前五，但国际航运占其排放57%。哥本哈根正通过电动渡轮等举措推动航运脱碳，探索清洁航运路径。",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+      "title": "呼吸顺畅之前",
+      "summary": "Huxley通过墙屏通报农场疑似凶杀案，三名嫌疑人仍在现场，邀Cu同行并称新鲜空气对她有益。他同时打手语，或是讨好她，或因本周照顾女儿养成了习惯。Cu已记不清原因。",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
     },
     {
-      "id": "3f56bb3a047586031732dfb1a7c30e1222030ce93f391dedc169159e85611948",
+      "id": "e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
       "category": "AI 与科技",
       "source": "TechCrunch",
-      "title": "美政府2027年前增持AI初创企业股份",
-      "summary": "FAA已付费使用该AI初创企业协助梳理空中交通，如今还有望持有其最多10%的股份。",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+      "title": "社交媒体信息流失控？三步重新掌控",
+      "summary": "不想彻底退出社交媒体？可通过主动管理信息流找回控制权：取消关注无益账号、调整算法推荐、设置使用边界，让平台重新为你服务而非消耗你。",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
     }
   ]
 }
